@@ -28,34 +28,46 @@ python3 -I scripts/check_text.py app/src/data/questions.json app/src/data/item-n
 
 ## ゲームデータを更新する（新しいセットやパッチのとき）
 
-データは次の2か所から取得します。配信元のサーバーに負荷をかけないように、必要なときだけ実行してください。
+データは次の4か所から取得します。配信元のサーバーに負荷をかけないように、必要なときだけ実行してください。
 
-- **Data Dragon**（Riot Games 公式）：チャンピオン、コスト、特性の名前、アイテムの名前、画像
-- **CommunityDragon**：アイテムの合成レシピと、全セット共通のアイテム説明
+| 取得元 | 使うもの | 利用条件 |
+|---|---|---|
+| Data Dragon（Riot Games 公式） | チャンピオン、コスト、特性とアイテムの名前、画像 | Riot Games のファンコンテンツ方針 |
+| League of Legends Wiki | どのチャンピオンがどの特性を持つか | CC BY-SA 3.0 |
+| MetaTFT の日本語ファイル | スキル・特性・役割の、ゲーム内の公式日本語テキスト | 文章は Riot Games のもの。MetaTFT 独自の統計は使わない |
+| CommunityDragon | アイテムの合成レシピと、全セット共通のアイテム説明 | 公開データ |
 
-2026年12月時点では、CommunityDragon がセット19にまだ対応していません。そのため、チャンピオンの特性とスキル、特性の効果、紋章のレシピは入っていません。CommunityDragon が対応したら、`scripts/build_data.py` で特性の情報も読み込むようにしてください。
+`app/src/data/game.json` のうち、チャンピオンの特性の対応は League of Legends Wiki のデータから作っています。この部分は CC BY-SA 3.0 です。
 
 ```sh
-# 1. Data Dragon の最新版を調べる（例: 16.24.1）
-curl -s https://ddragon.leagueoflegends.com/api/versions.json | head -c 40
+V=16.24.1   # Data Dragon の最新版（https://ddragon.leagueoflegends.com/api/versions.json の先頭）
+UA="tft-quiz-data-builder"
 
-# 2. Data Dragon のデータを取得する（版は 1 で調べたもの）
-V=16.24.1
+# 1. Data Dragon
 mkdir -p data-raw/ddragon && echo $V > data-raw/ddragon/version.txt
 for f in tft-champion tft-trait tft-item; do
-  curl -s -A "tft-quiz-data-builder" -o data-raw/ddragon/$f.json \
-    "https://ddragon.leagueoflegends.com/cdn/$V/data/ja_JP/$f.json"
+  curl -s -A "$UA" -o data-raw/ddragon/$f.json "https://ddragon.leagueoflegends.com/cdn/$V/data/ja_JP/$f.json"
   sleep 1
 done
 
-# 3. CommunityDragon のデータを取得する（前回から変わっていなければ取得しない）
-curl -s --compressed -A "tft-quiz-data-builder" -z data-raw/ja_jp.json \
-  -o data-raw/ja_jp.json https://raw.communitydragon.org/latest/cdragon/tft/ja_jp.json
+# 2. League of Legends Wiki（チャンピオンの特性）
+mkdir -p data-raw/wiki
+curl -s -A "$UA" "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Module:TFTUnitData/data&format=json" \
+  | python3 -I -c "import json,sys; d=json.load(sys.stdin); print(list(d['query']['pages'].values())[0]['revisions'][0]['slots']['main']['*'])" \
+  > data-raw/wiki/TFTUnitData_data.lua
 
-# 4. クイズ用のデータを作る（セット番号とパッチは scripts/build_data.py の先頭で変える）
+# 3. MetaTFT の日本語ファイル（セット番号はファイル名に入っている）
+mkdir -p data-raw/metatft
+curl -s --compressed -A "$UA" -o data-raw/metatft/TFTSet19_latest_ja_jp.json https://data.metatft.com/lookups/TFTSet19_latest_ja_jp.json
+
+# 4. CommunityDragon（前回から変わっていなければ取得しない）
+curl -s --compressed -A "$UA" -z data-raw/ja_jp.json -o data-raw/ja_jp.json https://raw.communitydragon.org/latest/cdragon/tft/ja_jp.json
+
+# 5. クイズ用のデータを作る（セット番号・パッチ・ファイル名は scripts/build_data.py の先頭で変える）
+#    Wiki と MetaTFT で特性が食い違うと「注意:」が表示されるので、内容を確認する
 python3 -I scripts/build_data.py data-raw app/src/data/game.json
 
-# 5. 画像を取得する（取得済みの画像は取得しない。1枚ごとに1秒待つ）
+# 6. 画像を取得する（取得済みの画像は取得しない。1枚ごとに1秒待つ）
 python3 -I scripts/fetch_icons.py $V app/src/data/game.icons.txt app/public/icons
 ```
 

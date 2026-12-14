@@ -3,8 +3,11 @@ export type TermKind = 'champion' | 'item' | 'trait';
 export interface Champion {
   name: string;
   cost: number;
-  /** 今のセットのデータでは、まだ特性の情報がないため空のことがある */
   traits: string[];
+  /** 役割（例: 魔力キャスター） */
+  role: string;
+  range: number | null;
+  ability: { name: string; description: string };
   icon: string;
 }
 
@@ -12,6 +15,11 @@ export interface Trait {
   name: string;
   /** チャンピオン1体だけが持つ特性 */
   unique: boolean;
+  /** 効果が発動する人数 */
+  tiers: number[];
+  description: string;
+  /** 発動する人数ごとの効果 */
+  levels: string[];
   icon: string;
 }
 

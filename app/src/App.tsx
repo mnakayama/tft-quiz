@@ -96,7 +96,15 @@ export default function App() {
       </main>
       <footer className="app-footer">
         <p>
-          ゲームデータは、Riot Games が公開している Data Dragon と、CommunityDragon のデータを使っています。
+          ゲームデータは、Riot Games が公開している Data Dragon と CommunityDragon のデータを使っています。チャンピオンの特性は{' '}
+          <a href="https://wiki.leagueoflegends.com/en-us/" rel="noopener">
+            League of Legends Wiki
+          </a>
+          （
+          <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">
+            CC BY-SA 3.0
+          </a>
+          ）のデータを使っています。日本語のスキル説明と特性の説明は、MetaTFT が公開しているデータに含まれるゲーム内のテキストです。
         </p>
         <p>
           TFT 学習クイズは Riot Games

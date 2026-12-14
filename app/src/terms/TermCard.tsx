@@ -83,15 +83,18 @@ function CardBody({ term, go }: { term: TermRef; go: (t: TermRef) => void }) {
   if (term.kind === 'champion') {
     const champion = game.champions[term.slug];
     if (!champion) return <p>説明が見つかりません。</p>;
-    const sameCost = Object.entries(game.champions).filter(
-      ([slug, c]) => slug !== term.slug && c.cost === champion.cost,
-    );
     return (
       <>
         <Title
           kind="champion"
           slug={term.slug}
-          sub={<span className={`cost-badge cost-${champion.cost}`}>{champion.cost}コスト</span>}
+          sub={
+            <span className="term-card__badges">
+              <span className={`cost-badge cost-${champion.cost}`}>{champion.cost}コスト</span>
+              {champion.role && <span className="plain-badge">{champion.role}</span>}
+              {champion.range !== null && <span className="plain-badge">射程{champion.range}マス</span>}
+            </span>
+          }
         />
         {champion.traits.length > 0 && (
           <>
@@ -103,14 +106,12 @@ function CardBody({ term, go }: { term: TermRef; go: (t: TermRef) => void }) {
             </div>
           </>
         )}
-        <h4 className="term-card__heading">同じ{champion.cost}コストのチャンピオン</h4>
-        <div className="term-card__chips">
-          {sameCost.map(([slug]) => (
-            <Chip key={slug} kind="champion" slug={slug} go={go} />
-          ))}
-        </div>
-        {champion.traits.length === 0 && (
-          <p className="term-card__note">特性とスキルの説明は、セット{game.set}のデータが公開されたら追加します。</p>
+        {champion.ability.name && (
+          <>
+            <h4 className="term-card__heading">スキル：{champion.ability.name}</h4>
+            <Description text={champion.ability.description} />
+            <p className="term-card__note">数値は「★1/★2/★3」の順に並んでいます。</p>
+          </>
         )}
       </>
     );
@@ -208,10 +209,23 @@ function CardBody({ term, go }: { term: TermRef; go: (t: TermRef) => void }) {
   const members = Object.entries(game.champions)
     .filter(([, c]) => c.traits.includes(term.slug))
     .sort(([, a], [, b]) => a.cost - b.cost);
+  const sub = trait.unique
+    ? '特性（1体だけが持つ特性）'
+    : trait.tiers.length > 0
+      ? `特性・発動する人数 ${trait.tiers.join(' / ')}`
+      : '特性';
   return (
     <>
-      <Title kind="trait" slug={term.slug} sub={trait.unique ? '特性（1体だけが持つ特性）' : '特性'} />
-      {members.length > 0 ? (
+      <Title kind="trait" slug={term.slug} sub={sub} />
+      <Description text={trait.description} />
+      {trait.levels.length > 0 && (
+        <ul className="term-card__levels">
+          {trait.levels.map((level) => (
+            <li key={level}>{level}</li>
+          ))}
+        </ul>
+      )}
+      {members.length > 0 && (
         <>
           <h4 className="term-card__heading">この特性を持つチャンピオン</h4>
           <div className="term-card__chips">
@@ -220,10 +234,6 @@ function CardBody({ term, go }: { term: TermRef; go: (t: TermRef) => void }) {
             ))}
           </div>
         </>
-      ) : (
-        <p className="term-card__note">
-          特性の効果と、この特性を持つチャンピオンは、セット{game.set}のデータが公開されたら追加します。
-        </p>
       )}
     </>
   );
