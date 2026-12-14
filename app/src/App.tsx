@@ -47,15 +47,24 @@ export default function App() {
   return (
     <TermProvider>
       <header className="app-header">
-        <h1 className="app-title" onClick={() => setRound(null)}>
-          TFT 学習クイズ
-        </h1>
+        <div className="app-header__inner">
+          <h1 className="app-title" onClick={() => setRound(null)}>
+            <span className="app-title__mark" aria-hidden="true">
+              TFT
+            </span>
+            学習クイズ
+          </h1>
+          <span className="patch-badge">
+            セット{game.set}・パッチ{game.patch}
+          </span>
+        </div>
       </header>
       <main className="app-main">
         {round ? (
           <Quiz key={round.map((q) => q.id).join()} questions={round} onFinish={() => setRound(null)} />
         ) : (
           <div className="start">
+            <h2 className="start__title">基本を身につけるクイズ</h2>
             <p className="start__lead">
               Iron から Gold のプレイヤー向けに、試合で役立つ基本を学べる問題を出題します。1回につき{QUESTIONS_PER_ROUND}問です。
             </p>
@@ -66,9 +75,14 @@ export default function App() {
             <ul className="category-list">
               {CATEGORIES.map((category) => {
                 const count = allQuestions.filter((q) => category.id === 'all' || q.category === category.id).length;
+                if (count === 0) return null;
                 return (
                   <li key={category.id}>
-                    <button type="button" className="category" onClick={() => start(category.id)} disabled={count === 0}>
+                    <button
+                      type="button"
+                      className={`category ${category.id === 'all' ? 'category--primary' : ''}`}
+                      onClick={() => start(category.id)}
+                    >
                       <span className="category__label">{category.label}</span>
                       <span className="category__description">{category.description}</span>
                       <span className="category__count">{count}問</span>
@@ -82,7 +96,7 @@ export default function App() {
       </main>
       <footer className="app-footer">
         <p>
-          ゲームデータは CommunityDragon が公開しているセット{game.set}のデータを使っています。
+          ゲームデータは、Riot Games が公開している Data Dragon と、CommunityDragon のデータを使っています。
         </p>
         <p>
           TFT 学習クイズは Riot Games

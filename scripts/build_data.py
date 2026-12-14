@@ -1,69 +1,74 @@
-"""CommunityDragon の日本語データから、クイズで使うデータを作る。
+"""クイズで使うゲームデータを作る。
+
+データの取り方:
+    - Data Dragon（Riot Games 公式）: 今のセットのチャンピオン、コスト、特性の名前、アイテムの名前、画像
+    - CommunityDragon: アイテムの合成レシピと、全セット共通のアイテム説明
+      （CommunityDragon が今のセットに対応していない間は、前のセットのレシピを使う。
+       基本アイテムのレシピは、何年も変わっていない）
 
 使い方:
-    python3 -I scripts/build_data.py data-raw/ja_jp.json app/src/data/game.json
+    python3 -I scripts/build_data.py data-raw app/src/data/game.json
 
-出力するもの:
-    - champions: チャンピオン（コスト、特性、スキル）
-    - traits: 特性（発動人数、説明）
-    - items: 素材と完成アイテム（合成レシピ、説明）
-    - icons: 画像のパス（scripts/fetch_icons.py が使う）
+data-raw には次のファイルを置く（取得方法は README.md を参照）:
+    data-raw/ddragon/tft-champion.json, tft-trait.json, tft-item.json, version.txt
+    data-raw/ja_jp.json（CommunityDragon）
 """
 
 import json
+import os
 import re
 import sys
 
-SET_NUMBER = "18"
-SET_MUTATOR = "TFTSet18"
+SET_NUMBER = "19"
+PATCH = "19.1c"
 
-# 能力値の名前（データ上のキー → 表示名、パーセント表示かどうか）
-STAT_LABELS = {
-    "AD": ("攻撃力", True),
-    "AP": ("魔力", False),
-    "AS": ("攻撃速度", False),
-    "Armor": ("物理防御", False),
-    "MagicResist": ("魔法防御", False),
-    "Health": ("体力", False),
-    "Mana": ("マナ", False),
-    "CritChance": ("クリティカル率", False),
+# パッチ 19.1 で効果が大きく変わったアイテム。共通データの説明は古いので表示しない
+CHANGED_IN_PATCH = {
+    "DA_Bloodthirster",
+    "DA_BlueBuff",
+    "DA_Crownguard",
+    "DA_Deathblade",
+    "DA_RabadonsDeathcap",
+    "DA_TitansResolve",
+    "DA_IonicSpark",
+    "DA_SpearOfShojin",
 }
-STAT_PERCENT_UNIT = {"AS", "CritChance"}
 
-ROLE_LABELS = {
-    "ADTank": "物理タンク",
-    "APTank": "魔法タンク",
-    "ADCarry": "物理アタッカー",
-    "APCarry": "魔法アタッカー",
-    "ADCaster": "物理スキル型",
-    "APCaster": "魔法スキル型",
-    "ADFighter": "物理ファイター",
-    "APFighter": "魔法ファイター",
-    "ADSpecialist": "物理スペシャリスト",
-    "APSpecialist": "魔法スペシャリスト",
+# 同じ名前のチャンピオンを見分けるための表示名
+NAME_OVERRIDES = {
+    "DA_Akali_TrueDamage19": "アカリ（True Damage）",
+    "DA_AkaliKDA19": "アカリ（K/DA）",
+}
+
+STAT_LABELS = {
+    "AD": ("攻撃力", "ratio"),
+    "AP": ("魔力", "plain"),
+    "AS": ("攻撃速度", "percent"),
+    "Armor": ("物理防御", "plain"),
+    "MagicResist": ("魔法防御", "plain"),
+    "Health": ("体力", "plain"),
+    "Mana": ("マナ", "plain"),
+    "CritChance": ("クリティカル率", "percent"),
 }
 
 
 def to_slug(api_name: str) -> str:
-    """apiName を問題文で使う短い ID に変換する。例: DA_InfinityEdge → infinity_edge"""
+    """ID を問題文で使う短い ID に変換する。例: DA_Component_BFSword → bf_sword, DA_Ahri19 → ahri"""
     name = api_name
-    for prefix in ("DA_Component_", "DA_18_", "DA_"):
+    for prefix in ("DA_Component_", "DA_19_", "DA_"):
         if name.startswith(prefix):
             name = name[len(prefix):]
             break
-    name = re.sub(r"18(_[A-Za-z]+)?$", "", name)  # DA_Gromp18_AP → Gromp, DA_Lux18_Base → Lux
-    name = name.replace("LeBlanc", "Leblanc").replace("GnarSmall", "Gnar")
-    name = re.sub(r"_(AD|AP)$", "", name)
+    name = name.replace("19", "")
+    name = name.replace("KSante", "Ksante").replace("DrMundo", "Drmundo")
     name = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", "_", name)
     name = re.sub(r"(?<=[A-Z])(?=[A-Z][a-z])", "_", name)
-    return name.lower().replace("__", "_").strip("_")
+    return re.sub(r"_+", "_", name.lower()).strip("_")
 
 
 def format_number(value: float) -> str:
     rounded = round(value, 1)
-    if rounded == int(rounded):
-        return str(int(rounded))
-    return str(rounded)
+    return str(int(rounded)) if rounded == int(rounded) else str(rounded)
 
 
 def resolve_text(text: str | None, variables: dict) -> str:
@@ -75,7 +80,7 @@ def resolve_text(text: str | None, variables: dict) -> str:
     def replace_variable(match: re.Match) -> str:
         expression = match.group(1)
         if ":" in expression or "." in expression.split("*")[0]:
-            return ""  # ゲーム内部の参照なので表示しない
+            return ""
         multiplier = 1.0
         if "*" in expression:
             expression, factor = expression.split("*", 1)
@@ -84,16 +89,14 @@ def resolve_text(text: str | None, variables: dict) -> str:
             except ValueError:
                 return "（数値）"
         value = lowered.get(expression.lower())
-        if value is None:
-            return "（数値）"
-        return format_number(value * multiplier)
+        return "（数値）" if value is None else format_number(value * multiplier)
 
     text = re.sub(r"@([^@]+)@", replace_variable, text)
-    text = re.sub(r"%i:[^%]+%", "", text)  # アイコン指定
-    text = re.sub(r"\{\{[^}]+\}\}", "", text)  # 別の説明への参照
+    text = re.sub(r"%i:[^%]+%", "", text)
+    text = re.sub(r"\{\{[^}]+\}\}", "", text)
     text = text.replace("&nbsp;", " ").replace("\\r\\n", "\n").replace("\\n", "\n").replace("\r", "")
     text = re.sub(r"<br\s*/?>", "\n", text)
-    text = re.sub(r"<[^>]+>", "", text)  # 色やキーワードのタグ
+    text = re.sub(r"<[^>]+>", "", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
     text = re.sub(r"[ \t]+\n", "\n", text)
     return text.strip()
@@ -101,151 +104,105 @@ def resolve_text(text: str | None, variables: dict) -> str:
 
 def format_stats(effects: dict) -> list[str]:
     lines = []
-    for key, (label, is_ratio) in STAT_LABELS.items():
+    for key, (label, style) in STAT_LABELS.items():
         value = effects.get(key)
         if not isinstance(value, (int, float)) or value == 0:
             continue
-        if is_ratio:
+        if style == "ratio":
             lines.append(f"{label} +{format_number(value * 100)}%")
-        elif key in STAT_PERCENT_UNIT:
+        elif style == "percent":
             lines.append(f"{label} +{format_number(value)}%")
         else:
             lines.append(f"{label} +{format_number(value)}")
     return lines
 
 
-def main(source_path: str, output_path: str) -> None:
-    with open(source_path, encoding="utf-8") as f:
-        data = json.load(f)
+def main(raw_dir: str, output_path: str) -> None:
+    def load(path: str):
+        with open(os.path.join(raw_dir, path), encoding="utf-8") as f:
+            return json.load(f)
 
-    set_data = next(s for s in data["setData"] if s.get("mutator") == SET_MUTATOR)
-    all_items = {i["apiName"]: i for i in data["items"]}
-    generic_items_by_name = {
-        i["name"]: i
-        for i in data["items"]
-        if i["apiName"].startswith("TFT_Item_") and i.get("desc")
+    dd_champions = load("ddragon/tft-champion.json")["data"]
+    dd_traits = load("ddragon/tft-trait.json")["data"]
+    dd_items = load("ddragon/tft-item.json")["data"]
+    with open(os.path.join(raw_dir, "ddragon/version.txt"), encoding="utf-8") as f:
+        ddragon_version = f.read().strip()
+    cdragon = load("ja_jp.json")
+    cd_items = {i["apiName"]: i for i in cdragon["items"]}
+    generic_by_name = {
+        i["name"]: i for i in cdragon["items"] if i["apiName"].startswith("TFT_Item_") and i.get("desc")
     }
-    icons: set[str] = set()
+
+    icons: list[tuple[str, str]] = []  # (Data Dragon 上のパス, 保存先の相対パス)
     slugs: dict[str, str] = {}
 
-    def register_slug(kind: str, api_name: str) -> str:
+    def register(kind: str, api_name: str) -> str:
         slug = to_slug(api_name)
         key = f"{kind}:{slug}"
         if key in slugs and slugs[key] != api_name:
-            raise SystemExit(f"ID が重複しています: {key} ({slugs[key]} と {api_name})")
+            raise SystemExit(f"ID が重複しています: {key}（{slugs[key]} と {api_name}）")
         slugs[key] = api_name
         return slug
 
+    def icon(group: str, file_name: str) -> str:
+        local = f"{group}/{file_name.lower()}"
+        icons.append((f"{group}/{file_name}", local))
+        return local
+
     # 特性
     traits = {}
-    trait_slug_by_name = {}
-    for trait in data["sets"][SET_NUMBER]["traits"]:
-        slug = register_slug("trait", trait["apiName"])
-        first_effect = trait["effects"][0]["variables"] if trait["effects"] else {}
-        description = trait["desc"]
-        # 発動段階ごとの行は、段階ごとの数値で置き換える
-        tiers = []
-        for effect in trait["effects"]:
-            if isinstance(effect.get("minUnits"), int):
-                tiers.append(effect["minUnits"])
-        rows = re.findall(r"<row>(.*?)</row>", description)
-        for row, effect in zip(rows, trait["effects"]):
-            resolved_row = resolve_text(
-                row.replace("@MinUnits@", str(effect["minUnits"])), effect["variables"]
-            )
-            description = description.replace(f"<row>{row}</row>", resolved_row, 1)
+    for api_name, trait in dd_traits.items():
+        slug = register("trait", api_name)
         traits[slug] = {
             "name": trait["name"],
-            "tiers": tiers,
-            "description": resolve_text(description, first_effect),
-            "icon": trait["icon"],
+            "unique": "UniqueTrait" in api_name,
+            "icon": icon("tft-trait", trait["image"]["full"]),
         }
-        trait_slug_by_name[trait["name"]] = slug
-        icons.add(trait["icon"])
 
-    # チャンピオン（特性を持つものだけがショップに出る）
+    # チャンピオン（Data Dragon には特性の情報がないので、traits は空にする）
     champions = {}
-    for champion in set_data["champions"]:
-        if not champion["traits"] or champion["cost"] not in (1, 2, 3, 4, 5):
-            continue
-        # 同じチャンピオンの別形態（例: ラックス (フェイ)）は除く
-        if "(" in champion["name"]:
-            continue
-        slug = register_slug("champion", champion["apiName"])
-        ability = champion.get("ability") or {}
-        ability_variables = {}
-        for variable in ability.get("variables", []):
-            values = variable.get("value") or []
-            if len(values) > 1:
-                ability_variables[variable["name"]] = values[1]  # ★1の値
-        stats = champion.get("stats") or {}
+    for api_name, champion in dd_champions.items():
+        slug = register("champion", api_name)
         champions[slug] = {
-            "name": champion["name"],
+            "name": NAME_OVERRIDES.get(api_name, champion["name"]),
             "cost": champion["cost"],
-            "traits": [trait_slug_by_name[t] for t in champion["traits"] if t in trait_slug_by_name],
-            "role": ROLE_LABELS.get(champion.get("role") or "", ""),
-            "range": stats.get("range"),
-            "ability": {
-                "name": ability.get("name", ""),
-                "description": resolve_text(ability.get("desc"), ability_variables),
-            },
-            "icon": champion["tileIcon"] or champion["squareIcon"],
+            "traits": [],
+            "icon": icon("tft-champion", champion["image"]["icon"]),
         }
-        icons.add(champions[slug]["icon"])
 
-    # アイテム
+    # アイテム（素材と、素材2つで作れるアイテム）
     items = {}
-    set_item_names = set(set_data["items"])
-    components = sorted(
-        {c for name in set_item_names if name.startswith("DA_") for c in all_items.get(name, {}).get("composition", [])}
-    )
-    for api_name in components:
-        item = all_items[api_name]
-        generic = generic_items_by_name.get(item["name"], {})
-        slug = register_slug("item", api_name)
-        items[slug] = {
-            "name": item["name"],
-            "kind": "component",
-            "recipe": [],
-            "stats": format_stats(generic.get("effects", {})),
-            "description": "",
-            "icon": item["icon"],
-        }
-        icons.add(item["icon"])
-
-    for api_name in sorted(set_item_names):
-        item = all_items.get(api_name)
-        if not item or not api_name.startswith("DA_") or len(item["composition"]) != 2:
+    for api_name, item in dd_items.items():
+        is_component = api_name.startswith("DA_Component_")
+        recipe_source = cd_items.get(api_name, {}).get("composition") or []
+        is_craftable = len(recipe_source) == 2 and all(c in dd_items for c in recipe_source)
+        if not (is_component or is_craftable):
             continue
-        generic = generic_items_by_name.get(item["name"], {})
-        is_emblem = "Emblem" in api_name
-        slug = register_slug("item", api_name)
+        slug = register("item", api_name)
+        generic = generic_by_name.get(item["name"], {})
+        changed = api_name in CHANGED_IN_PATCH
         items[slug] = {
             "name": item["name"],
-            "kind": "emblem" if is_emblem else "completed",
-            "recipe": [to_slug(c) for c in item["composition"]],
-            "stats": format_stats(generic.get("effects", {})),
-            "description": resolve_text(generic.get("desc"), generic.get("effects", {})),
-            "icon": item["icon"],
+            "kind": "component" if is_component else ("emblem" if "Emblem" in api_name else "completed"),
+            "recipe": [to_slug(c) for c in recipe_source] if is_craftable else [],
+            "stats": [] if changed else format_stats(generic.get("effects", {})),
+            "description": "" if changed else resolve_text(generic.get("desc"), generic.get("effects", {})),
+            "changedInPatch": changed,
+            "icon": icon("tft-item", item["image"]["full"]),
         }
-        if is_emblem:
-            trait_name = item["name"].removesuffix("の紋章")
-            items[slug]["description"] = f"装備したチャンピオンが「{trait_name}」の特性を獲得する。"
-            items[slug]["trait"] = trait_slug_by_name.get(trait_name, "")
-        icons.add(item["icon"])
 
     output = {
         "set": SET_NUMBER,
-        "source": "CommunityDragon (raw.communitydragon.org/latest/cdragon/tft/ja_jp.json)",
+        "patch": PATCH,
+        "source": f"Data Dragon {ddragon_version} / CommunityDragon",
         "champions": champions,
         "traits": traits,
         "items": items,
     }
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=1)
-
     with open(output_path.replace(".json", ".icons.txt"), "w", encoding="utf-8") as f:
-        f.write("\n".join(sorted(icons)) + "\n")
+        f.write("".join(f"{remote}\t{local}\n" for remote, local in sorted(set(icons))))
 
     print(f"チャンピオン {len(champions)} 体、特性 {len(traits)} 個、アイテム {len(items)} 個を書き出しました。")
 

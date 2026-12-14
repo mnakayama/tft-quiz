@@ -3,17 +3,15 @@ export type TermKind = 'champion' | 'item' | 'trait';
 export interface Champion {
   name: string;
   cost: number;
+  /** 今のセットのデータでは、まだ特性の情報がないため空のことがある */
   traits: string[];
-  role: string;
-  range: number | null;
-  ability: { name: string; description: string };
   icon: string;
 }
 
 export interface Trait {
   name: string;
-  tiers: number[];
-  description: string;
+  /** チャンピオン1体だけが持つ特性 */
+  unique: boolean;
   icon: string;
 }
 
@@ -23,12 +21,14 @@ export interface Item {
   recipe: string[];
   stats: string[];
   description: string;
+  /** 今のパッチで効果が大きく変わったため、説明を表示しないアイテム */
+  changedInPatch: boolean;
   icon: string;
-  trait?: string;
 }
 
 export interface GameData {
   set: string;
+  patch: string;
   source: string;
   champions: Record<string, Champion>;
   traits: Record<string, Trait>;

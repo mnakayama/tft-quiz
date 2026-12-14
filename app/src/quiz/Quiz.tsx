@@ -1,5 +1,15 @@
 import { useState } from 'react';
-import type { Question } from '../types';
+import type { Category, Question } from '../types';
+
+const CATEGORY_LABELS: Record<Category, string> = {
+  item_recipe: 'アイテムの合成',
+  champion_cost: 'チャンピオンのコスト',
+  champion_trait: 'チャンピオンの特性',
+  economy: 'ゴールドの管理',
+  leveling: 'レベル上げ',
+  positioning: '配置',
+  item_usage: 'アイテムの使い方',
+};
 import { RichText } from '../terms/RichText';
 
 interface Props {
@@ -32,20 +42,27 @@ export function Quiz({ questions, onFinish }: Props) {
         <span>
           {index + 1}問目 / 全{questions.length}問
         </span>
+        <div className="progress-bar" aria-hidden="true">
+          <div className="progress-bar__fill" style={{ width: `${((index + (answered ? 1 : 0)) / questions.length) * 100}%` }} />
+        </div>
         <button type="button" className="link-button" onClick={onFinish}>
           やめる
         </button>
       </div>
 
-      {question.situation && <SituationBox situation={question.situation} />}
-
-      <h2 className="quiz__question">
-        <RichText text={question.question} interactive={termsOpen} />
-      </h2>
-
-      {!answered && question.type === 'knowledge' && (
-        <p className="quiz__hint">回答すると、アイテムやチャンピオンの名前を押して説明を見られます。</p>
-      )}
+      <section className="question-card">
+        <div className="question-card__meta">
+          <span className="tag tag--gold">Level {question.level}</span>
+          <span className="tag">{CATEGORY_LABELS[question.category]}</span>
+        </div>
+        {question.situation && <SituationBox situation={question.situation} />}
+        <h2 className="quiz__question">
+          <RichText text={question.question} interactive={termsOpen} />
+        </h2>
+        {!answered && question.type === 'knowledge' && (
+          <p className="quiz__hint">回答すると、アイテムやチャンピオンの名前を押して説明を見られます。</p>
+        )}
+      </section>
 
       <ol className="choices">
         {question.choices.map((choice) => {
@@ -98,7 +115,6 @@ function SituationBox({ situation }: { situation: NonNullable<Question['situatio
   if (situation.hp !== undefined) items.push(['HP（プレイヤーの体力）', String(situation.hp)]);
   return (
     <section className="situation" aria-label="状況">
-      <h3 className="situation__title">状況</h3>
       {items.length > 0 && (
         <dl className="situation__list">
           {items.map(([label, value]) => (

@@ -1,166 +1,193 @@
-assets/characters/tft18_ahri/tft18_ahri_square.tex
-assets/characters/tft18_akali/tft18_akali_square.tex
-assets/characters/tft18_alistar/tft18_alistar_square.tex
-assets/characters/tft18_alune/hud/tft18_alune_square.tex
-assets/characters/tft18_amumu/tft18_amumu_square.tex
-assets/characters/tft18_aphelios/tft18_aphelios_square.tex
-assets/characters/tft18_ashe/tft18_ashe_square.tex
-assets/characters/tft18_azir/tft18_azir_square.tex
-assets/characters/tft18_brambleback/tft18_brambleback_square.tex
-assets/characters/tft18_caitlyn/tft18_caitlyn_square.tex
-assets/characters/tft18_camille/tft18_camille_square.tex
-assets/characters/tft18_cassiopeia/tft18_cassiopeia_square.tex
-assets/characters/tft18_cinderling/tft18_cinderling_square.tex
-assets/characters/tft18_diana/tft18_diana_square.tex
-assets/characters/tft18_draven/tft18_draven_square.tex
-assets/characters/tft18_elderdragon/hud/tft18_elderdragon_square.tex
-assets/characters/tft18_elise/tft18_elise_square.tex
-assets/characters/tft18_ezreal/tft18_ezreal_square.tex
-assets/characters/tft18_fiddlesticks/tft18_fiddlesticks_square.tex
-assets/characters/tft18_gnar/tft18_gnar_square.tex
-assets/characters/tft18_gromp/tft18_gromp_square.tex
-assets/characters/tft18_hecarim/tft18_hecarim_square.tex
-assets/characters/tft18_ivern/hud/tft18_ivern_square.tex
-assets/characters/tft18_karma/tft18_karma_square.tex
-assets/characters/tft18_kayle/tft18_kayle_square.tex
-assets/characters/tft18_kennen/tft18_kennen_square.tex
-assets/characters/tft18_khazix/tft18_khazix_square.tex
-assets/characters/tft18_kobuko/tft18_kobuko_square.tex
-assets/characters/tft18_kogmaw/tft18_kogmaw_square.tex
-assets/characters/tft18_krug/tft18_krug_square.tex
-assets/characters/tft18_leblanc/tft18_leblanc_square.tex
-assets/characters/tft18_leona/tft18_leona_square.tex
-assets/characters/tft18_lillia/tft18_lillia_square.tex
-assets/characters/tft18_lux/tft18_lux_square.tex
-assets/characters/tft18_malphite/tft18_malphite_square.tex
-assets/characters/tft18_maokai/tft18_maokai_square.tex
-assets/characters/tft18_masteryi/tft18_masteryi_square.tex
-assets/characters/tft18_morgana/tft18_morgana_square.tex
-assets/characters/tft18_murkwolf/tft18_murkwolf_square.tex
-assets/characters/tft18_nidalee/tft18_nidalee_square.tex
-assets/characters/tft18_ornn/tft18_ornn_square.tex
-assets/characters/tft18_rakan/tft18_rakan_square.tex
-assets/characters/tft18_rammus/tft18_rammus_square.tex
-assets/characters/tft18_raptor/tft18_crimsonraptor_teamplanner_splash.tex
-assets/characters/tft18_reksai/tft18_reksai_square.tex
-assets/characters/tft18_rengar/tft18_rengar_square.tex
-assets/characters/tft18_scuttlecrab/tft18_scuttlecrab_square.tex
-assets/characters/tft18_sejuani/tft18_sejuani_square.tex
-assets/characters/tft18_sentinel/tft18_sentinel_square.tex
-assets/characters/tft18_sentry/tft18_sentry_square.tex
-assets/characters/tft18_sett/tft18_sett_square.tex
-assets/characters/tft18_shen/tft18_shen_square.tex
-assets/characters/tft18_sivir/tft18_sivir_square.tex
-assets/characters/tft18_soraka/tft18_soraka_square.tex
-assets/characters/tft18_taric/tft18_taric_square.tex
-assets/characters/tft18_teemo/tft18_teemo_square.tex
-assets/characters/tft18_tristana/tft18_tristana_square.tex
-assets/characters/tft18_varus/tft18_varus_square.tex
-assets/characters/tft18_veigar/tft18_veigar_square.tex
-assets/characters/tft18_vi/tft18_vi_square.tex
-assets/characters/tft18_warwick/tft18_warwick_square.tex
-assets/characters/tft18_xayah/tft18_xayah_square.tex
-assets/characters/tft18_yorick/tft18_yorick_square.tex
-assets/characters/tft18_yunara/tft18_yunara_square.tex
-assets/characters/tft18_zyra/tft18_zyra_square.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_blackthorn.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_blossom.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_brawler.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_elderwood.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_executioner.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_fae.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_hunter.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_inferno.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_invoker.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_lunar.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_primal.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_rapidfire.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_ravager.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_spellweaver.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_sprykin.tex
-assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_vanguard.tex
-assets/maps/tft/icons/items/hexcore/tft_item_adaptivehelm.tex
-assets/maps/tft/icons/items/hexcore/tft_item_archangelsstaff.tex
-assets/maps/tft/icons/items/hexcore/tft_item_bfsword.tex
-assets/maps/tft/icons/items/hexcore/tft_item_bloodthirster.tex
-assets/maps/tft/icons/items/hexcore/tft_item_bluebuff.tex
-assets/maps/tft/icons/items/hexcore/tft_item_bramblevest.tex
-assets/maps/tft/icons/items/hexcore/tft_item_chainvest.tex
-assets/maps/tft/icons/items/hexcore/tft_item_crownguard.tex
-assets/maps/tft/icons/items/hexcore/tft_item_deathblade.tex
-assets/maps/tft/icons/items/hexcore/tft_item_dragonsclaw.tex
-assets/maps/tft/icons/items/hexcore/tft_item_forceofnature.tex
-assets/maps/tft/icons/items/hexcore/tft_item_frozenheart.tex
-assets/maps/tft/icons/items/hexcore/tft_item_fryingpan.tex
-assets/maps/tft/icons/items/hexcore/tft_item_gargoylestoneplate.tex
-assets/maps/tft/icons/items/hexcore/tft_item_giantsbelt.tex
-assets/maps/tft/icons/items/hexcore/tft_item_guardianangel.tex
-assets/maps/tft/icons/items/hexcore/tft_item_guinsoosrageblade.tex
-assets/maps/tft/icons/items/hexcore/tft_item_hextechgunblade.tex
-assets/maps/tft/icons/items/hexcore/tft_item_infinityedge.tex
-assets/maps/tft/icons/items/hexcore/tft_item_ionicspark.tex
-assets/maps/tft/icons/items/hexcore/tft_item_jeweledgauntlet.tex
-assets/maps/tft/icons/items/hexcore/tft_item_krakenslayer.tex
-assets/maps/tft/icons/items/hexcore/tft_item_lastwhisper.tex
-assets/maps/tft/icons/items/hexcore/tft_item_leviathan.tex
-assets/maps/tft/icons/items/hexcore/tft_item_madredsbloodrazor.tex
-assets/maps/tft/icons/items/hexcore/tft_item_morellonomicon.tex
-assets/maps/tft/icons/items/hexcore/tft_item_needlesslylargerod.tex
-assets/maps/tft/icons/items/hexcore/tft_item_negatroncloak.tex
-assets/maps/tft/icons/items/hexcore/tft_item_nightharvester.tex
-assets/maps/tft/icons/items/hexcore/tft_item_powergauntlet.tex
-assets/maps/tft/icons/items/hexcore/tft_item_quicksilver.tex
-assets/maps/tft/icons/items/hexcore/tft_item_rabadonsdeathcap.tex
-assets/maps/tft/icons/items/hexcore/tft_item_rapidfirecannon.tex
-assets/maps/tft/icons/items/hexcore/tft_item_recurvebow.tex
-assets/maps/tft/icons/items/hexcore/tft_item_redbuff.tex
-assets/maps/tft/icons/items/hexcore/tft_item_sparringgloves.tex
-assets/maps/tft/icons/items/hexcore/tft_item_spatula.tex
-assets/maps/tft/icons/items/hexcore/tft_item_spearofshojin.tex
-assets/maps/tft/icons/items/hexcore/tft_item_spectralgauntlet.tex
-assets/maps/tft/icons/items/hexcore/tft_item_spiritvisagerr.tex
-assets/maps/tft/icons/items/hexcore/tft_item_steraksgage.tex
-assets/maps/tft/icons/items/hexcore/tft_item_tacticiansring.tex
-assets/maps/tft/icons/items/hexcore/tft_item_tacticiansscepter.tex
-assets/maps/tft/icons/items/hexcore/tft_item_tearofthegoddess.tex
-assets/maps/tft/icons/items/hexcore/tft_item_thiefsgloves.tex
-assets/maps/tft/icons/items/hexcore/tft_item_titansresolve.tex
-assets/maps/tft/icons/items/hexcore/tft_item_unstableconcoction.tex
-assets/maps/tft/icons/items/hexcore/tft_item_voidstaff.tex
-assets/maps/tft/icons/items/hexcore/tft_item_warmogsarmor.tex
-assets/ux/traiticons/trait_icon_18_adaptor.tex
-assets/ux/traiticons/trait_icon_18_apexpredator.tex
-assets/ux/traiticons/trait_icon_18_attuned.tex
-assets/ux/traiticons/trait_icon_18_avatar.tex
-assets/ux/traiticons/trait_icon_18_blossom.tex
-assets/ux/traiticons/trait_icon_18_bountyseeker.tex
-assets/ux/traiticons/trait_icon_18_brawler.tex
-assets/ux/traiticons/trait_icon_18_caustic.tex
-assets/ux/traiticons/trait_icon_18_coven.tex
-assets/ux/traiticons/trait_icon_18_defender.tex
-assets/ux/traiticons/trait_icon_18_eclipse.tex
-assets/ux/traiticons/trait_icon_18_elderwood.tex
-assets/ux/traiticons/trait_icon_18_emeraldaspect.tex
-assets/ux/traiticons/trait_icon_18_executioner.tex
-assets/ux/traiticons/trait_icon_18_fae.tex
-assets/ux/traiticons/trait_icon_18_florafatalis.tex
-assets/ux/traiticons/trait_icon_18_greenfather.tex
-assets/ux/traiticons/trait_icon_18_hunter.tex
-assets/ux/traiticons/trait_icon_18_inferno.tex
-assets/ux/traiticons/trait_icon_18_invoker.tex
-assets/ux/traiticons/trait_icon_18_juggernaut.tex
-assets/ux/traiticons/trait_icon_18_lunar.tex
-assets/ux/traiticons/trait_icon_18_monolith.tex
-assets/ux/traiticons/trait_icon_18_oldgod.tex
-assets/ux/traiticons/trait_icon_18_oldgrowth.tex
-assets/ux/traiticons/trait_icon_18_primal.tex
-assets/ux/traiticons/trait_icon_18_rapidfire.tex
-assets/ux/traiticons/trait_icon_18_ravager.tex
-assets/ux/traiticons/trait_icon_18_riftbeast.tex
-assets/ux/traiticons/trait_icon_18_rival.tex
-assets/ux/traiticons/trait_icon_18_solar.tex
-assets/ux/traiticons/trait_icon_18_spellweaver.tex
-assets/ux/traiticons/trait_icon_18_sprykin.tex
-assets/ux/traiticons/trait_icon_18_summoner.tex
-assets/ux/traiticons/trait_icon_18_vanguard.tex
-assets/ux/traiticons/trait_icon_18_zyraorigin.tex
+tft-champion/DA_19_Ahri.png	tft-champion/da_19_ahri.png
+tft-champion/DA_AkaliKDA19.png	tft-champion/da_akalikda19.png
+tft-champion/DA_Akali_TrueDamage19.png	tft-champion/da_akali_truedamage19.png
+tft-champion/DA_Alistar19.png	tft-champion/da_alistar19.png
+tft-champion/DA_Alune19.png	tft-champion/da_alune19.png
+tft-champion/DA_Amumu19.png	tft-champion/da_amumu19.png
+tft-champion/DA_Annie19.png	tft-champion/da_annie19.png
+tft-champion/DA_Aphelios19.png	tft-champion/da_aphelios19.png
+tft-champion/DA_Ashe19.png	tft-champion/da_ashe19.png
+tft-champion/DA_Aurora19.png	tft-champion/da_aurora19.png
+tft-champion/DA_Bard19.png	tft-champion/da_bard19.png
+tft-champion/DA_BaronNashor19.png	tft-champion/da_baronnashor19.png
+tft-champion/DA_Braum19.png	tft-champion/da_braum19.png
+tft-champion/DA_Briar19.png	tft-champion/da_briar19.png
+tft-champion/DA_Camille19.png	tft-champion/da_camille19.png
+tft-champion/DA_DrMundo19.png	tft-champion/da_drmundo19.png
+tft-champion/DA_Draven19.png	tft-champion/da_draven19.png
+tft-champion/DA_Ekko19.png	tft-champion/da_ekko19.png
+tft-champion/DA_Elise19.png	tft-champion/da_elise19.png
+tft-champion/DA_Evelynn19.png	tft-champion/da_evelynn19.png
+tft-champion/DA_Ezreal19.png	tft-champion/da_ezreal19.png
+tft-champion/DA_Galio19.png	tft-champion/da_galio19.png
+tft-champion/DA_Garen19.png	tft-champion/da_garen19.png
+tft-champion/DA_Gnar19.png	tft-champion/da_gnar19.png
+tft-champion/DA_Gragas19.png	tft-champion/da_gragas19.png
+tft-champion/DA_Graves19.png	tft-champion/da_graves19.png
+tft-champion/DA_Gwen19.png	tft-champion/da_gwen19.png
+tft-champion/DA_Illaoi19.png	tft-champion/da_illaoi19.png
+tft-champion/DA_Janna19.png	tft-champion/da_janna19.png
+tft-champion/DA_Jax19.png	tft-champion/da_jax19.png
+tft-champion/DA_Jhin19.png	tft-champion/da_jhin19.png
+tft-champion/DA_Jinx19.png	tft-champion/da_jinx19.png
+tft-champion/DA_KSante19.png	tft-champion/da_ksante19.png
+tft-champion/DA_Kaisa19.png	tft-champion/da_kaisa19.png
+tft-champion/DA_Karthus19.png	tft-champion/da_karthus19.png
+tft-champion/DA_Katarina19.png	tft-champion/da_katarina19.png
+tft-champion/DA_Kayle19.png	tft-champion/da_kayle19.png
+tft-champion/DA_Kayn19.png	tft-champion/da_kayn19.png
+tft-champion/DA_Kennen19.png	tft-champion/da_kennen19.png
+tft-champion/DA_Kobuko19.png	tft-champion/da_kobuko19.png
+tft-champion/DA_LeeSin19.png	tft-champion/da_leesin19.png
+tft-champion/DA_Leona19.png	tft-champion/da_leona19.png
+tft-champion/DA_Lillia19.png	tft-champion/da_lillia19.png
+tft-champion/DA_Locke19.png	tft-champion/da_locke19.png
+tft-champion/DA_Lucian19.png	tft-champion/da_lucian19.png
+tft-champion/DA_Lulu19.png	tft-champion/da_lulu19.png
+tft-champion/DA_Lux19.png	tft-champion/da_lux19.png
+tft-champion/DA_Malzahar19.png	tft-champion/da_malzahar19.png
+tft-champion/DA_Mel19.png	tft-champion/da_mel19.png
+tft-champion/DA_MissFortune19.png	tft-champion/da_missfortune19.png
+tft-champion/DA_Mordekaiser19.png	tft-champion/da_mordekaiser19.png
+tft-champion/DA_Nasus19.png	tft-champion/da_nasus19.png
+tft-champion/DA_Neeko19.png	tft-champion/da_neeko19.png
+tft-champion/DA_Nidalee19.png	tft-champion/da_nidalee19.png
+tft-champion/DA_Nunu19.png	tft-champion/da_nunu19.png
+tft-champion/DA_Olaf19.png	tft-champion/da_olaf19.png
+tft-champion/DA_Pyke19.png	tft-champion/da_pyke19.png
+tft-champion/DA_Qiyana19.png	tft-champion/da_qiyana19.png
+tft-champion/DA_Rakan19.png	tft-champion/da_rakan19.png
+tft-champion/DA_Rell19.png	tft-champion/da_rell19.png
+tft-champion/DA_RenataGlasc19.png	tft-champion/da_renataglasc19.png
+tft-champion/DA_Renekton19.png	tft-champion/da_renekton19.png
+tft-champion/DA_Samira19.png	tft-champion/da_samira19.png
+tft-champion/DA_Senna19.png	tft-champion/da_senna19.png
+tft-champion/DA_Seraphine19_Indie.png	tft-champion/da_seraphine19_indie.png
+tft-champion/DA_Sett19.png	tft-champion/da_sett19.png
+tft-champion/DA_Shyvana19.png	tft-champion/da_shyvana19.png
+tft-champion/DA_Smeech19.png	tft-champion/da_smeech19.png
+tft-champion/DA_Sona19.png	tft-champion/da_sona19.png
+tft-champion/DA_Swain19.png	tft-champion/da_swain19.png
+tft-champion/DA_Syndra19.png	tft-champion/da_syndra19.png
+tft-champion/DA_Taliyah19.png	tft-champion/da_taliyah19.png
+tft-champion/DA_Taric19.png	tft-champion/da_taric19.png
+tft-champion/DA_Teemo19.png	tft-champion/da_teemo19.png
+tft-champion/DA_Thresh19.png	tft-champion/da_thresh19.png
+tft-champion/DA_Tibbers19.png	tft-champion/da_tibbers19.png
+tft-champion/DA_Tristana19.png	tft-champion/da_tristana19.png
+tft-champion/DA_TwistedFate19.png	tft-champion/da_twistedfate19.png
+tft-champion/DA_Varus19.png	tft-champion/da_varus19.png
+tft-champion/DA_Vayne19.png	tft-champion/da_vayne19.png
+tft-champion/DA_Vi19.png	tft-champion/da_vi19.png
+tft-champion/DA_Viego19.png	tft-champion/da_viego19.png
+tft-champion/DA_Vladimir19.png	tft-champion/da_vladimir19.png
+tft-champion/DA_Wukong19.png	tft-champion/da_wukong19.png
+tft-champion/DA_Xayah19.png	tft-champion/da_xayah19.png
+tft-champion/DA_Yasuo19.png	tft-champion/da_yasuo19.png
+tft-champion/DA_Yone19.png	tft-champion/da_yone19.png
+tft-champion/DA_Yorick19.png	tft-champion/da_yorick19.png
+tft-champion/DA_Yunara19.png	tft-champion/da_yunara19.png
+tft-champion/DA_Yuumi19.png	tft-champion/da_yuumi19.png
+tft-champion/DA_Zac19.png	tft-champion/da_zac19.png
+tft-champion/DA_Zeri19.png	tft-champion/da_zeri19.png
+tft-champion/DA_Ziggs19.png	tft-champion/da_ziggs19.png
+tft-champion/DA_Zoe19.png	tft-champion/da_zoe19.png
+tft-item/DA_AdaptiveHelm.png	tft-item/da_adaptivehelm.png
+tft-item/DA_ArchangelsStaff.png	tft-item/da_archangelsstaff.png
+tft-item/DA_Bloodthirster.png	tft-item/da_bloodthirster.png
+tft-item/DA_BlueBuff.png	tft-item/da_bluebuff.png
+tft-item/DA_BrambleVest.png	tft-item/da_bramblevest.png
+tft-item/DA_Component_BFSword.png	tft-item/da_component_bfsword.png
+tft-item/DA_Component_ChainVest.png	tft-item/da_component_chainvest.png
+tft-item/DA_Component_FryingPan.png	tft-item/da_component_fryingpan.png
+tft-item/DA_Component_GiantsBelt.png	tft-item/da_component_giantsbelt.png
+tft-item/DA_Component_NeedlesslyLargeRod.png	tft-item/da_component_needlesslylargerod.png
+tft-item/DA_Component_NegatronCloak.png	tft-item/da_component_negatroncloak.png
+tft-item/DA_Component_RecurveBow.png	tft-item/da_component_recurvebow.png
+tft-item/DA_Component_SparringGloves.png	tft-item/da_component_sparringgloves.png
+tft-item/DA_Component_Spatula.png	tft-item/da_component_spatula.png
+tft-item/DA_Component_TearOfTheGoddess.png	tft-item/da_component_tearofthegoddess.png
+tft-item/DA_Crownguard.png	tft-item/da_crownguard.png
+tft-item/DA_Deathblade.png	tft-item/da_deathblade.png
+tft-item/DA_DragonsClaw.png	tft-item/da_dragonsclaw.png
+tft-item/DA_EdgeOfNight.png	tft-item/da_edgeofnight.png
+tft-item/DA_Evenshroud.png	tft-item/da_evenshroud.png
+tft-item/DA_GargoyleStoneplate.png	tft-item/da_gargoylestoneplate.png
+tft-item/DA_GiantSlayer.png	tft-item/da_giantslayer.png
+tft-item/DA_GuinsoosRageblade.png	tft-item/da_guinsoosrageblade.png
+tft-item/DA_HandOfJustice.png	tft-item/da_handofjustice.png
+tft-item/DA_HextechGunblade.png	tft-item/da_hextechgunblade.png
+tft-item/DA_InfinityEdge.png	tft-item/da_infinityedge.png
+tft-item/DA_IonicSpark.png	tft-item/da_ionicspark.png
+tft-item/DA_JeweledGauntlet.png	tft-item/da_jeweledgauntlet.png
+tft-item/DA_KrakensFury.png	tft-item/da_krakensfury.png
+tft-item/DA_LastWhisper.png	tft-item/da_lastwhisper.png
+tft-item/DA_Morellonomicon.png	tft-item/da_morellonomicon.png
+tft-item/DA_NashorsTooth.png	tft-item/da_nashorstooth.png
+tft-item/DA_ProtectorsVow.png	tft-item/da_protectorsvow.png
+tft-item/DA_Quicksilver.png	tft-item/da_quicksilver.png
+tft-item/DA_RabadonsDeathcap.png	tft-item/da_rabadonsdeathcap.png
+tft-item/DA_RedBuff.png	tft-item/da_redbuff.png
+tft-item/DA_SpearOfShojin.png	tft-item/da_spearofshojin.png
+tft-item/DA_SpiritVisage.png	tft-item/da_spiritvisage.png
+tft-item/DA_SteadfastHeart.png	tft-item/da_steadfastheart.png
+tft-item/DA_SteraksGage.png	tft-item/da_steraksgage.png
+tft-item/DA_StrikersFlail.png	tft-item/da_strikersflail.png
+tft-item/DA_SunfireCape.png	tft-item/da_sunfirecape.png
+tft-item/DA_TacticiansCape.png	tft-item/da_tacticianscape.png
+tft-item/DA_TacticiansCrown.png	tft-item/da_tacticianscrown.png
+tft-item/DA_TacticiansShield.png	tft-item/da_tacticiansshield.png
+tft-item/DA_ThiefsGloves.png	tft-item/da_thiefsgloves.png
+tft-item/DA_TitansResolve.png	tft-item/da_titansresolve.png
+tft-item/DA_VoidStaff.png	tft-item/da_voidstaff.png
+tft-item/DA_WarmogsArmor.png	tft-item/da_warmogsarmor.png
+tft-trait/DA_Akali_TrueDamage19_UniqueTrait.png	tft-trait/da_akali_truedamage19_uniquetrait.png
+tft-trait/DA_Alistar19_UniqueTrait.png	tft-trait/da_alistar19_uniquetrait.png
+tft-trait/DA_Amumu19_UniqueTrait.png	tft-trait/da_amumu19_uniquetrait.png
+tft-trait/DA_Arcanist19.png	tft-trait/da_arcanist19.png
+tft-trait/DA_BaronNashor19_UniqueTrait.png	tft-trait/da_baronnashor19_uniquetrait.png
+tft-trait/DA_Bodyguard19.png	tft-trait/da_bodyguard19.png
+tft-trait/DA_Choreographer19.png	tft-trait/da_choreographer19.png
+tft-trait/DA_Collab19.png	tft-trait/da_collab19.png
+tft-trait/DA_DemonVision19.png	tft-trait/da_demonvision19.png
+tft-trait/DA_DrMundo19_UniqueTrait.png	tft-trait/da_drmundo19_uniquetrait.png
+tft-trait/DA_EDM19.png	tft-trait/da_edm19.png
+tft-trait/DA_Encore19.png	tft-trait/da_encore19.png
+tft-trait/DA_Frontman19.png	tft-trait/da_frontman19.png
+tft-trait/DA_Garen19_UniqueTrait.png	tft-trait/da_garen19_uniquetrait.png
+tft-trait/DA_GlitterBomb19.png	tft-trait/da_glitterbomb19.png
+tft-trait/DA_Gwen19_UniqueTrait.png	tft-trait/da_gwen19_uniquetrait.png
+tft-trait/DA_Heartsteel19.png	tft-trait/da_heartsteel19.png
+tft-trait/DA_Heavenscale19.png	tft-trait/da_heavenscale19.png
+tft-trait/DA_Hitmaker19.png	tft-trait/da_hitmaker19.png
+tft-trait/DA_Illbeats19.png	tft-trait/da_illbeats19.png
+tft-trait/DA_IonicSpark19.png	tft-trait/da_ionicspark19.png
+tft-trait/DA_Janna19_UniqueTrait.png	tft-trait/da_janna19_uniquetrait.png
+tft-trait/DA_Jazz19.png	tft-trait/da_jazz19.png
+tft-trait/DA_Juggernaut19.png	tft-trait/da_juggernaut19.png
+tft-trait/DA_KDA19.png	tft-trait/da_kda19.png
+tft-trait/DA_Malzahar19_UniqueTrait.png	tft-trait/da_malzahar19_uniquetrait.png
+tft-trait/DA_Manager19.png	tft-trait/da_manager19.png
+tft-trait/DA_MissFortune19_UniqueTrait.png	tft-trait/da_missfortune19_uniquetrait.png
+tft-trait/DA_Mosher19.png	tft-trait/da_mosher19.png
+tft-trait/DA_MysticInstrument19.png	tft-trait/da_mysticinstrument19.png
+tft-trait/DA_Nidalee19_UniqueTrait.png	tft-trait/da_nidalee19_uniquetrait.png
+tft-trait/DA_Nunu19_UniqueTrait.png	tft-trait/da_nunu19_uniquetrait.png
+tft-trait/DA_OceanSong19.png	tft-trait/da_oceansong19.png
+tft-trait/DA_Pentakill19.png	tft-trait/da_pentakill19.png
+tft-trait/DA_Prodigy19.png	tft-trait/da_prodigy19.png
+tft-trait/DA_Rakan19_UniqueTrait.png	tft-trait/da_rakan19_uniquetrait.png
+tft-trait/DA_Rell19_UniqueTrait.png	tft-trait/da_rell19_uniquetrait.png
+tft-trait/DA_Renegade19.png	tft-trait/da_renegade19.png
+tft-trait/DA_RnB19.png	tft-trait/da_rnb19.png
+tft-trait/DA_Seraphine19_IndieTrait.png	tft-trait/da_seraphine19_indietrait.png
+tft-trait/DA_Seraphine19_RisingStarTrait.png	tft-trait/da_seraphine19_risingstartrait.png
+tft-trait/DA_Seraphine19_SuperstarTrait.png	tft-trait/da_seraphine19_superstartrait.png
+tft-trait/DA_Sona19_UniqueTrait.png	tft-trait/da_sona19_uniquetrait.png
+tft-trait/DA_Swiftstriker19.png	tft-trait/da_swiftstriker19.png
+tft-trait/DA_Teemo19_UniqueTrait.png	tft-trait/da_teemo19_uniquetrait.png
+tft-trait/DA_Trickshot19.png	tft-trait/da_trickshot19.png
+tft-trait/DA_TrueDamage19.png	tft-trait/da_truedamage19.png
+tft-trait/DA_TwistedFate19_UniqueTrait.png	tft-trait/da_twistedfate19_uniquetrait.png
+tft-trait/DA_Virtuosos19.png	tft-trait/da_virtuosos19.png
+tft-trait/DA_Zeri19_UniqueTrait.png	tft-trait/da_zeri19_uniquetrait.png

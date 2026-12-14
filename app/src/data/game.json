@@ -1,1622 +1,826 @@
 {
- "set": "18",
- "source": "CommunityDragon (raw.communitydragon.org/latest/cdragon/tft/ja_jp.json)",
+ "set": "19",
+ "patch": "19.1c",
+ "source": "Data Dragon 16.24.1 / CommunityDragon",
  "champions": {
-  "gromp": {
-   "name": "グロンプ",
-   "cost": 2,
-   "traits": [
-    "riftbeast",
-    "adaptor"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "ベルチーバブル",
-    "description": "アダプター: 現在の対象に向かって有毒な泡を吐き出す。泡は最初の敵に命中した時点で爆発し、（数値）の魔法ダメージを与える。爆発の1マス以内にいる敵は（数値）秒かけて（数値）の魔法ダメージを受ける。\n\nアダプター: 対象に強力なスロウ効果を付与する。\n\nパープルバフ: （数値）秒ごとに魔力が（数値）増加する。"
-   },
-   "icon": "assets/characters/tft18_gromp/tft18_gromp_square.tex"
-  },
-  "murkwolf": {
-   "name": "マークウルフ",
-   "cost": 2,
-   "traits": [
-    "riftbeast",
-    "slayer"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "引き裂く爪",
-    "description": "（数値）マス以内で最も体力の低い敵に跳びかかり、（数値）の物理ダメージを与える。次の（数値）回の通常攻撃の攻撃速度が（数値）増加し、（数値）の追加物理ダメージを与える。\n\nグレーバフ: 「正確無比」を獲得し、クリティカル率が（数値）増加する。この効果は減少体力に応じて最大（数値）まで増加する。"
-   },
-   "icon": "assets/characters/tft18_murkwolf/tft18_murkwolf_square.tex"
-  },
-  "sentry": {
-   "name": "小石",
-   "cost": 1,
-   "traits": [
-    "riftbeast",
-    "invoker"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "蒼き光線",
-    "description": "毎秒最大マナの（数値）を消費し始めて、対象に向けてレーザーを詠唱する。詠唱中は毎秒、対象に（数値） の魔法ダメージを与え、魔法防御を（数値）低下させる。\n\nティールバフ: 詠唱（数値）秒ごとに、（数値）のマナ自動回復を獲得する。"
-   },
-   "icon": "assets/characters/tft18_sentry/tft18_sentry_square.tex"
-  },
-  "cinderling": {
-   "name": "シンダーリング",
-   "cost": 1,
-   "traits": [
-    "riftbeast",
-    "hunter"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "鋭葉カッター",
-    "description": "鋭い刃のような葉を5枚召喚して現在の対象に収束させ、合計（数値）の物理ダメージを与え、（数値）秒間、（数値）%の負傷と（数値）%の燃焼を付与する。\n\nスカーレットバフ: スキルを使用するたびにシンダーリングの攻撃力が（数値）増加する。\n\n負傷: 受ける回復効果を低下させる。\n燃焼: 毎秒、対象の最大体力の一定割合にあたる確定ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_cinderling/tft18_cinderling_square.tex"
-  },
-  "scuttlecrab": {
-   "name": "スカトルクラブ",
-   "cost": 2,
-   "traits": [
-    "riftbeast",
-    "juggernaut"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "掘り起こせるか？",
-    "description": "自動効果: 通常攻撃がダンスに変化し、隣接するすべての敵に（数値）の物理ダメージを与える。\n\n発動効果: 地下に潜り、（数値）秒間、耐久力が（数値）増加し、効果時間中（数値）の体力を回復する。\n\nグリーンバフ: 体力が（数値）を下回った味方は、最大体力の（数値）にあたる体力を回復する。"
-   },
-   "icon": "assets/characters/tft18_scuttlecrab/tft18_scuttlecrab_square.tex"
-  },
-  "krug": {
-   "name": "クルーグ",
-   "cost": 3,
-   "traits": [
-    "riftbeast",
-    "brawler"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "ロック＆リロール",
-    "description": "自動効果: 倒されると、体力（数値）のクルーグレット2体に分裂し、即座に敵を挑発して自身に攻撃させる。\n\n発動効果: 最大体力を（数値）獲得し、対象に向かって転がって（数値）のダメージを与える。\n\nスレートバフ: 倒されると、クルーグとクルーグレットが味方に最大体力（数値）分の耐久値を持つシールドを付与する。"
-   },
-   "icon": "assets/characters/tft18_krug/tft18_krug_square.tex"
-  },
-  "sentinel": {
-   "name": "センチネル",
-   "cost": 4,
-   "traits": [
-    "riftbeast",
-    "vanguard",
-    "invoker"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "蒼き衝撃波",
-    "description": "（数値）秒間、耐久値（数値） のシールドを獲得する。地面を叩きつけ、最も多くの敵がいる方向に地割れを発生させる。命中した敵は短時間ノックアップされ、（数値） の魔法ダメージを受け、（数値）のマナリーヴを付与される。\n\nブルーバフ: 守護神がスキルを使用するたび、味方のマナ自動回復が（数値）増加する。\n\nマナリーヴ: 次に使用するスキルのマナコストを増加させる。"
-   },
-   "icon": "assets/characters/tft18_sentinel/tft18_sentinel_square.tex"
-  },
-  "brambleback": {
-   "name": "ブランブルバック",
-   "cost": 4,
-   "traits": [
-    "riftbeast",
-    "slayer"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "深紅の憤怒",
-    "description": "自動効果: 対象を倒すと次の対象に跳びかかり、（数値）の物理ダメージを与える。\n\n発動効果: （数値）秒間、攻撃力が（数値）増加する。この効果時間中は（数値）の物理防御を無視する。\n\nレッドバフ: 通常攻撃が敵に（数値）%の燃焼を付与し、最大体力の（数値）を回復する。"
-   },
-   "icon": "assets/characters/tft18_brambleback/tft18_brambleback_square.tex"
-  },
-  "xayah": {
-   "name": "ザヤ",
-   "cost": 1,
-   "traits": [
-    "elderwood",
-    "fae",
-    "rapidfire"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "デッドリープルーム",
-    "description": "次の通常攻撃（数値）回の間、攻撃速度を（数値）獲得する。これらの通常攻撃は羽根に置き換わり、（数値） の物理ダメージを与え、物理防御を（数値） 低下させる。"
-   },
-   "icon": "assets/characters/tft18_xayah/tft18_xayah_square.tex"
-  },
-  "ornn": {
-   "name": "オーン",
-   "cost": 1,
-   "traits": [
-    "elderwood",
-    "defender"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "ふいごの息",
-    "description": "発動効果: （数値）秒間、耐久値（数値）のシールドを獲得し、扇形範囲内の敵に（数値）魔法ダメージを与える。\n\nクエスト: 各対人戦でオーンがブロックしたダメージを「鍛冶場パワー」として蓄える。★3になるとこの効果が（数値）増加する。十分な「鍛冶場パワー」を獲得するたびに、「アーティファクトの金床」を1個獲得する。(鍛冶場パワー: （数値） / （数値）)"
-   },
-   "icon": "assets/characters/tft18_ornn/tft18_ornn_square.tex"
-  },
-  "nidalee": {
-   "name": "ニダリー",
-   "cost": 4,
-   "traits": [
-    "primal",
-    "adaptor"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "槍投げ",
-    "description": "アダプター : 次の通常攻撃（数値）回の間、攻撃速度を（数値）獲得する。これらの通常攻撃は槍に変化し、（数値）の魔法ダメージを与える。3回目の通常攻撃はアイテム数が最も少ない最も遠くの敵を狙うようになり、（数値）の魔法ダメージを与える。\n\nアダプター: 敵を薙ぎ払う近接型のクーガーアサシンに変身する。"
-   },
-   "icon": "assets/characters/tft18_nidalee/tft18_nidalee_square.tex"
-  },
-  "hecarim": {
-   "name": "ヘカリム",
-   "cost": 3,
-   "traits": [
-    "elderwood",
-    "vanguard"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "ソウルドレイン",
-    "description": "3秒間、（数値）の物理防御と魔法防御を獲得し、効果時間中に体力を（数値）回復する。（数値）体の最も近い敵に向かって亡霊の騎士たちを放ち、（数値）の魔法ダメージを与え、（数値）秒間スタンさせる。"
-   },
-   "icon": "assets/characters/tft18_hecarim/tft18_hecarim_square.tex"
-  },
-  "ezreal": {
-   "name": "エズリアル",
-   "cost": 4,
-   "traits": [
-    "elderwood",
-    "executioner"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "森の突風",
-    "description": "現在対象としている敵から離れるようにブリンクして、対象に（数値）の物理ダメージを与え、攻撃速度を（数値）獲得する。\n\n4回目のスキル発動時に「森の突風」で獲得した攻撃速度をすべて消費し、敵の数が最も多い集団を貫通する衝撃波を放つ。この衝撃波は、（数値）の物理ダメージを与え、敵を1体貫通するごとにダメージが（数値）ずつ減少する(最低（数値）)。"
-   },
-   "icon": "assets/characters/tft18_ezreal/tft18_ezreal_square.tex"
-  },
-  "azir": {
-   "name": "アジール",
-   "cost": 3,
-   "traits": [
-    "blackthorn",
-    "executioner",
-    "summoner"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "目覚めよ！",
-    "description": "攻撃速度が（数値）増加し、次の通常攻撃（数値）回の間、兵士を（数値）体召喚する。これらの通常攻撃は指令に置き換わり、各兵士がそれぞれ（数値）の魔法ダメージを与えるようになる。"
-   },
-   "icon": "assets/characters/tft18_azir/tft18_azir_square.tex"
-  },
-  "rek_sai": {
-   "name": "レク＝サイ",
-   "cost": 1,
-   "traits": [
-    "blackthorn",
-    "brawler"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "抜根",
-    "description": "自動効果: 体力を毎秒（数値）回復する。スキル使用後（数値）秒間は回復量が3倍になる。\n\n発動効果: 地面から飛び出して隣接する敵を（数値）秒間スタンさせ、（数値）の魔法ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_reksai/tft18_reksai_square.tex"
-  },
-  "veigar": {
-   "name": "ベイガー",
-   "cost": 1,
-   "traits": [
-    "blackthorn",
-    "sprykin",
-    "spellweaver"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "メテオバースト",
-    "description": "指定した対象に巨大な魔弾を放ち、（数値） の魔法ダメージを与える。対象の体力が最大体力の（数値）を下回っていた場合は、このダメージが（数値） に増加する。\n\n対象が倒されると、魔力が恒久的に（数値）%増加する。\n\n現在の増加量: （数値）%"
-   },
-   "icon": "assets/characters/tft18_veigar/tft18_veigar_square.tex"
-  },
-  "maokai": {
-   "name": "マオカイ",
-   "cost": 5,
-   "traits": [
-    "maokai_unique_trait",
-    "juggernaut"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "種を蒔く",
-    "description": "自動効果: （数値）ダメージをブロックするたびに、苗木が近くの敵に向かって飛びかかり、（数値）の魔法ダメージを与える。デスすると苗木が（数値）体飛び出す。\n\n発動効果: 対象に（数値）の魔法ダメージを与え、（数値） + 減少体力の（数値）にあたる体力を回復する。"
-   },
-   "icon": "assets/characters/tft18_maokai/tft18_maokai_square.tex"
-  },
-  "malphite": {
-   "name": "マルファイト",
-   "cost": 4,
-   "traits": [
-    "blackthorn",
-    "battlemage"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "石化した樹皮",
-    "description": "（数値）秒間、耐久値（数値）のシールドを獲得して「石化」状態になる。シールドが破壊されると闇の気の波を放ち、（数値）マス以内の敵に（数値）の魔法ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_malphite/tft18_malphite_square.tex"
-  },
-  "yorick": {
-   "name": "ヨリック",
-   "cost": 1,
-   "traits": [
-    "blossom",
-    "juggernaut",
-    "summoner"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "葬送",
-    "description": "自動効果: デス時に（数値）の最大体力を持つ「スピリットウォーカー」を召喚し、即座に敵を挑発して自身に攻撃させる。\n\n発動効果: 体力を（数値）回復して対象を攻撃し、（数値）の物理ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_yorick/tft18_yorick_square.tex"
-  },
-  "yunara": {
-   "name": "ユナラ",
-   "cost": 2,
-   "traits": [
-    "blossom",
-    "executioner"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "精神修養",
-    "description": "ダッシュして現在の対象にオーブを放つ。オーブは（数値） の物理ダメージを与えて分裂し、周囲の敵（数値）体に（数値） の物理ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_yunara/tft18_yunara_square.tex"
-  },
-  "sett": {
-   "name": "セト",
-   "cost": 4,
-   "traits": [
-    "blossom",
-    "brawler"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "ヘイメイカー",
-    "description": "自動効果: 各戦闘で初めて体力が最大体力の（数値）を下回った際、マナを100獲得する。\n\n発動効果: 強烈なパンチをため、体力を急速に（数値） 回復してから、扇状の広範囲に（数値） の物理ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_sett/tft18_sett_square.tex"
-  },
   "ahri": {
    "name": "アーリ",
    "cost": 4,
-   "traits": [
-    "blossom",
-    "spellweaver"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "スピリットボム",
-    "description": "（数値）マス以内で、周囲に最も多くの敵がいる地点にスピリットボムを放つ。スピリットボムは（数値）マス以内の敵に（数値） の魔法ダメージを与える。このダメージは爆発地点から1マス離れるごとに（数値）ずつ減少する。"
-   },
-   "icon": "assets/characters/tft18_ahri/tft18_ahri_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_19_ahri.png"
+  },
+  "akali_true_damage": {
+   "name": "アカリ（True Damage）",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_akali_truedamage19.png"
+  },
+  "akali_kda": {
+   "name": "アカリ（K/DA）",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_akalikda19.png"
+  },
+  "alistar": {
+   "name": "アリスター",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_alistar19.png"
+  },
+  "alune": {
+   "name": "アルーン",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_alune19.png"
+  },
+  "amumu": {
+   "name": "アムム",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_amumu19.png"
+  },
+  "annie": {
+   "name": "アニー",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_annie19.png"
+  },
+  "aphelios": {
+   "name": "アフェリオス",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_aphelios19.png"
   },
   "ashe": {
    "name": "アッシュ",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_ashe19.png"
+  },
+  "aurora": {
+   "name": "オーロラ",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_aurora19.png"
+  },
+  "bard": {
+   "name": "バード",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_bard19.png"
+  },
+  "baron_nashor": {
+   "name": "バロンナッシャー",
+   "cost": 7,
+   "traits": [],
+   "icon": "tft-champion/da_baronnashor19.png"
+  },
+  "braum": {
+   "name": "ブラウム",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_braum19.png"
+  },
+  "briar": {
+   "name": "ブライアー",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_briar19.png"
+  },
+  "camille": {
+   "name": "カミール",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_camille19.png"
+  },
+  "draven": {
+   "name": "ドレイヴン",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_draven19.png"
+  },
+  "drmundo": {
+   "name": "ドクター・ムンド",
    "cost": 5,
-   "traits": [
-    "blossom",
-    "hunter"
-   ],
-   "role": "",
-   "range": 6.0,
-   "ability": {
-    "name": "精霊の裂け目",
-    "description": "最も敵の数が多い直線上に向かって貫通する矢を放ち、（数値）の物理ダメージを与える。このダメージは敵に命中するたびに（数値）ずつ減少する(最小（数値）)。敵に命中しなかった場合、消費したマナの（数値）を返還する。\n\n矢が（数値）秒間軌跡を残す。軌跡の中の敵に（数値） + 最大体力の（数値）にあたる物理ダメージを毎秒与え、（数値）%のスロウ効果を付与する。\n\nスロウ効果: 攻撃速度が低下する。"
-   },
-   "icon": "assets/characters/tft18_ashe/tft18_ashe_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_drmundo19.png"
+  },
+  "ekko": {
+   "name": "エコー",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_ekko19.png"
   },
   "elise": {
    "name": "エリス",
-   "cost": 2,
-   "traits": [
-    "coven",
-    "vanguard"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "蜘蛛の女帝",
-    "description": "蜘蛛に変身し、最大体力が（数値）増加する。蜘蛛形態での通常攻撃は（数値）の追加魔法ダメージを与え、自身を（数値）回復させる。その後の発動で、（数値）秒間、攻撃速度が（数値）増加する。この効果は徐々に減衰する。"
-   },
-   "icon": "assets/characters/tft18_elise/tft18_elise_square.tex"
-  },
-  "caitlyn": {
-   "name": "ケイトリン",
-   "cost": 2,
-   "traits": [
-    "coven",
-    "hunter"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "ヘッドショット",
-    "description": "自動効果: 通常攻撃が3回ごとに「ヘッドショット」に置き換わり、（数値）の物理ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_caitlyn/tft18_caitlyn_square.tex"
-  },
-  "cassiopeia": {
-   "name": "カシオペア",
-   "cost": 3,
-   "traits": [
-    "coven",
-    "spellweaver"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "ノクサスブラスト",
-    "description": "対象と最も近い毒を受けていない敵を毒状態にし、（数値）秒かけて（数値）の魔法ダメージを与える。毒はスタックする。"
-   },
-   "icon": "assets/characters/tft18_cassiopeia/tft18_cassiopeia_square.tex"
-  },
-  "morgana": {
-   "name": "モルガナ",
-   "cost": 4,
-   "traits": [
-    "coven",
-    "invoker"
-   ],
-   "role": "",
-   "range": 2.0,
-   "ability": {
-    "name": "衰弱の呪い",
-    "description": "自動効果: （数値）のオムニヴァンプを獲得する。\n\n発動効果: 付近の敵（数値）体に闇の波動を放ち、（数値）の魔法ダメージを与えて、（数値）秒間呪いをかける。その後、同じ時間、（数値）マスの衰弱ゾーンを発生させ、毎秒（数値）の魔法ダメージを与える。呪われた敵は、呪われるたびに受けるダメージが（数値）増加する。"
-   },
-   "icon": "assets/characters/tft18_morgana/tft18_morgana_square.tex"
-  },
-  "rakan": {
-   "name": "ラカン",
    "cost": 1,
-   "traits": [
-    "fae",
-    "juggernaut",
-    "vanguard"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "魅惑の舞踊",
-    "description": "（数値）秒間シールドを（数値）獲得する。その後、この戦闘で最も多くのダメージを与えた味方に、（数値）秒間、徐々に減少する攻撃速度を（数値）付与する。"
-   },
-   "icon": "assets/characters/tft18_rakan/tft18_rakan_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_elise19.png"
   },
-  "lillia": {
-   "name": "リリア",
+  "evelynn": {
+   "name": "イブリン",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_evelynn19.png"
+  },
+  "ezreal": {
+   "name": "エズリアル",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_ezreal19.png"
+  },
+  "galio": {
+   "name": "ガリオ",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_galio19.png"
+  },
+  "garen": {
+   "name": "ガレン",
    "cost": 4,
-   "traits": [
-    "fae",
-    "defender"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "夢見の子守唄",
-    "description": "体力を（数値）回復し、近くの敵に（数値）匹の蝶を放つ。命中した敵に（数値）の魔法ダメージを与え、（数値）秒間、睡眠状態にする。対象は（数値）のダメージを受けると眠りから覚め、追加で最大体力の（数値）の魔法ダメージを受ける。"
-   },
-   "icon": "assets/characters/tft18_lillia/tft18_lillia_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_garen19.png"
+  },
+  "gnar": {
+   "name": "ナー",
+   "cost": 1,
+   "traits": [],
+   "icon": "tft-champion/da_gnar19.png"
+  },
+  "gragas": {
+   "name": "グラガス",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_gragas19.png"
+  },
+  "graves": {
+   "name": "グレイブス",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_graves19.png"
+  },
+  "gwen": {
+   "name": "グウェン",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_gwen19.png"
+  },
+  "illaoi": {
+   "name": "イラオイ",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_illaoi19.png"
+  },
+  "janna": {
+   "name": "ジャンナ",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_janna19.png"
+  },
+  "jax": {
+   "name": "ジャックス",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_jax19.png"
+  },
+  "jhin": {
+   "name": "ジン",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_jhin19.png"
+  },
+  "jinx": {
+   "name": "ジンクス",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_jinx19.png"
+  },
+  "kaisa": {
+   "name": "カイ＝サ",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_kaisa19.png"
+  },
+  "karthus": {
+   "name": "カーサス",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_karthus19.png"
+  },
+  "katarina": {
+   "name": "カタリナ",
+   "cost": 1,
+   "traits": [],
+   "icon": "tft-champion/da_katarina19.png"
+  },
+  "kayle": {
+   "name": "ケイル",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_kayle19.png"
+  },
+  "kayn": {
+   "name": "ケイン",
+   "cost": 1,
+   "traits": [],
+   "icon": "tft-champion/da_kayn19.png"
+  },
+  "kennen": {
+   "name": "ケネン",
+   "cost": 1,
+   "traits": [],
+   "icon": "tft-champion/da_kennen19.png"
   },
   "kobuko": {
    "name": "コブコ",
    "cost": 1,
-   "traits": [
-    "sprykin",
-    "brawler"
-   ],
-   "role": "魔法タンク",
-   "range": 1.0,
-   "ability": {
-    "name": "命のダンス",
-    "description": "2秒間かけて体力を（数値）回復する。次の通常攻撃がバッシュになり、（数値）の魔法ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_kobuko/tft18_kobuko_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_kobuko19.png"
+  },
+  "ksante": {
+   "name": "カ・サンテ",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_ksante19.png"
+  },
+  "lee_sin": {
+   "name": "リー・シン",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_leesin19.png"
+  },
+  "leona": {
+   "name": "レオナ",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_leona19.png"
+  },
+  "lillia": {
+   "name": "リリア",
+   "cost": 1,
+   "traits": [],
+   "icon": "tft-champion/da_lillia19.png"
+  },
+  "locke": {
+   "name": "ロック",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_locke19.png"
+  },
+  "lucian": {
+   "name": "ルシアン",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_lucian19.png"
+  },
+  "lulu": {
+   "name": "ルル",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_lulu19.png"
+  },
+  "lux": {
+   "name": "ラックス",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_lux19.png"
+  },
+  "malzahar": {
+   "name": "マルザハール",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_malzahar19.png"
+  },
+  "mel": {
+   "name": "メル",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_mel19.png"
+  },
+  "miss_fortune": {
+   "name": "ミス・フォーチュン",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_missfortune19.png"
+  },
+  "mordekaiser": {
+   "name": "モルデカイザー",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_mordekaiser19.png"
+  },
+  "nasus": {
+   "name": "ナサス",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_nasus19.png"
+  },
+  "neeko": {
+   "name": "ニーコ",
+   "cost": 1,
+   "traits": [],
+   "icon": "tft-champion/da_neeko19.png"
+  },
+  "nidalee": {
+   "name": "ニダリー",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_nidalee19.png"
+  },
+  "nunu": {
+   "name": "ヌヌ＆ウィルンプ",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_nunu19.png"
+  },
+  "olaf": {
+   "name": "オラフ",
+   "cost": 1,
+   "traits": [],
+   "icon": "tft-champion/da_olaf19.png"
+  },
+  "pyke": {
+   "name": "パイク",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_pyke19.png"
+  },
+  "qiyana": {
+   "name": "キヤナ",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_qiyana19.png"
+  },
+  "rakan": {
+   "name": "ラカン",
+   "cost": 7,
+   "traits": [],
+   "icon": "tft-champion/da_rakan19.png"
+  },
+  "rell": {
+   "name": "レル",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_rell19.png"
+  },
+  "renata_glasc": {
+   "name": "レナータ・グラスク",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_renataglasc19.png"
+  },
+  "renekton": {
+   "name": "レネクトン",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_renekton19.png"
+  },
+  "samira": {
+   "name": "サミーラ",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_samira19.png"
+  },
+  "senna": {
+   "name": "セナ",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_senna19.png"
+  },
+  "seraphine_indie": {
+   "name": "セラフィーン",
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_seraphine19_indie.png"
+  },
+  "sett": {
+   "name": "セト",
+   "cost": 1,
+   "traits": [],
+   "icon": "tft-champion/da_sett19.png"
+  },
+  "shyvana": {
+   "name": "シヴァーナ",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_shyvana19.png"
+  },
+  "smeech": {
+   "name": "スミーチ",
+   "cost": 7,
+   "traits": [],
+   "icon": "tft-champion/da_smeech19.png"
+  },
+  "sona": {
+   "name": "ソナ",
+   "cost": 7,
+   "traits": [],
+   "icon": "tft-champion/da_sona19.png"
+  },
+  "swain": {
+   "name": "スウェイン",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_swain19.png"
+  },
+  "syndra": {
+   "name": "シンドラ",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_syndra19.png"
+  },
+  "taliyah": {
+   "name": "タリヤ",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_taliyah19.png"
+  },
+  "taric": {
+   "name": "タリック",
+   "cost": 1,
+   "traits": [],
+   "icon": "tft-champion/da_taric19.png"
   },
   "teemo": {
    "name": "ティーモ",
-   "cost": 2,
-   "traits": [
-    "sprykin",
-    "invoker"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "ファンガス アマング アス",
-    "description": "最も近くにいる（数値）体の敵に、（数値） の魔法ダメージを与えるキノコの塊を2つ投げつける。その後、巨大なキノコを投げつけ、対象に（数値）の魔法ダメージを与える。\n\nスキルを使用するたびに（数値）の確率で追加のキノコを採集でき、拾うとボーナス効果を獲得する。\n\n赤: リロール（数値）回(赤キノコ: （数値）個)\n緑: タクティシャンの体力（数値）(緑キノコ: （数値）個)\n黄: （数値）XP(黄キノコ: （数値）個)"
-   },
-   "icon": "assets/characters/tft18_teemo/tft18_teemo_square.tex"
-  },
-  "rammus": {
-   "name": "ラムス",
-   "cost": 3,
-   "traits": [
-    "sprykin",
-    "defender"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "かたくなる",
-    "description": "敵を挑発して、このチャンピオンを攻撃させる。（数値）秒間、（数値）のシールドと（数値）の物理防御および魔法防御を獲得する。\n\nシールドが破壊されると、（数値）マス以内の敵に（数値）の物理ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_rammus/tft18_rammus_square.tex"
-  },
-  "gnar": {
-   "name": "ナー",
    "cost": 5,
-   "traits": [
-    "elderwood",
-    "sprykin",
-    "brawler"
-   ],
-   "role": "",
-   "range": 2.0,
-   "ability": {
-    "name": "ぷんすこ",
-    "description": "自動効果:毎秒（数値）の「怒り」を獲得し、通常攻撃ごとに（数値）の「怒り」を獲得する。\n\n発動効果:メガナーに変身し、（数値）マス以内の敵の最も大きな集団に向かってリープする。その後、（数値）マス以内の敵に（数値）の物理ダメージを与えて、対象の物理防御と魔法防御を（数値）低下させ、（数値）秒間スタンさせる。メガナーの体力が（数値）増加し、スキルが「掴んでぽいっ」に変化する。\n\n掴んでぽいっ: 対象を最も遠くにいる敵に投げつけ、（数値）の物理ダメージを与える。通り道にいた敵には（数値）の物理ダメージを与える。敵が残り1体の場合は、代わりにその敵をフィールド外に投げ飛ばす。"
-   },
-   "icon": "assets/characters/tft18_gnar/tft18_gnar_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_teemo19.png"
+  },
+  "thresh": {
+   "name": "スレッシュ",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_thresh19.png"
+  },
+  "tibbers": {
+   "name": "ティバーズ",
+   "cost": 3,
+   "traits": [],
+   "icon": "tft-champion/da_tibbers19.png"
   },
   "tristana": {
    "name": "トリスターナ",
-   "cost": 3,
-   "traits": [
-    "fae",
-    "sprykin",
-    "hunter"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "ヨードルグレネード",
-    "description": "対象に（数値）秒間持続する「ヨードルグレネード」を貼り付ける。発動中は射程が無限になり、攻撃速度が（数値） 増加する。効果時間が終了するとグレネードが爆発し、2マス以内のすべての敵にダメージを分散して与え、（数値） の物理ダメージ + 詠唱中の通常攻撃1回ごとに（数値） のダメージを与える。\n\n「ヨードルグレネード」が付与された敵が倒されると、トリスターナの新たな対象に付着する。"
-   },
-   "icon": "assets/characters/tft18_tristana/tft18_tristana_square.tex"
+   "cost": 2,
+   "traits": [],
+   "icon": "tft-champion/da_tristana19.png"
   },
-  "sivir": {
-   "name": "シヴィア",
-   "cost": 4,
-   "traits": [
-    "primal",
-    "hunter"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "ブーメランブレード",
-    "description": "現在の対象に（数値） の物理ダメージを与える巨大なクロスブレードを投げる。クロスブレードは周囲の敵の間を（数値）回跳ね返り、跳ね返るたびに（数値） の物理ダメージを与える。これで敵をキルすると、追加で（数値）回跳ね返る。"
-   },
-   "icon": "assets/characters/tft18_sivir/tft18_sivir_square.tex"
-  },
-  "vi": {
-   "name": "ヴァイ",
-   "cost": 3,
-   "traits": [
-    "primal",
-    "juggernaut"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "激情の拳",
-    "description": "自動効果: 通常攻撃時に体力を（数値） 回復する。\n\n発動効果: 野生の雄叫びをあげ、体力を（数値） 回復する。その後（数値）秒間、攻撃速度が（数値）、耐久力が（数値）増加し、アンストッパブル状態になる。"
-   },
-   "icon": "assets/characters/tft18_vi/tft18_vi_square.tex"
-  },
-  "akali": {
-   "name": "アカリ",
-   "cost": 1,
-   "traits": [
-    "inferno",
-    "adaptor",
-    "slayer"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "苦無撃",
-    "description": "アダプター: 対象に大量のクナイを飛ばし、（数値）の物理ダメージを与える。対象が炎上状態の場合、追加で（数値）のダメージを与える。\n\nアダプター: このスキルでキルすると、再発動する。"
-   },
-   "icon": "assets/characters/tft18_akali/tft18_akali_square.tex"
+  "twisted_fate": {
+   "name": "ツイステッド・フェイト",
+   "cost": 5,
+   "traits": [],
+   "icon": "tft-champion/da_twistedfate19.png"
   },
   "varus": {
    "name": "ヴァルス",
    "cost": 1,
-   "traits": [
-    "inferno",
-    "rapidfire"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "乾坤一擲",
-    "description": "力を溜めた後、対象と直線上の最も敵の数が多い方向に矢を放つ。命中した敵に（数値） の物理ダメージを与える。このダメージは敵に触れるたびに（数値）減少する(最小（数値）)。"
-   },
-   "icon": "assets/characters/tft18_varus/tft18_varus_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_varus19.png"
   },
-  "amumu": {
-   "name": "アムム",
+  "vayne": {
+   "name": "ヴェイン",
    "cost": 4,
-   "traits": [
-    "inferno",
-    "juggernaut"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "だだっこ",
-    "description": "自動効果: 毎秒、体力を（数値）回復し、（数値）マス以内の敵に（数値）の魔法ダメージを与える。\n\n発動効果: （数値）マス以内の敵に（数値）の魔法ダメージを与え、（数値）秒間スタンさせる。対象が炎上状態の場合、効果時間が（数値）秒に増加する。\n\n炎上: 対象の最大体力に応じた割合の確定ダメージを毎秒与える。"
-   },
-   "icon": "assets/characters/tft18_amumu/tft18_amumu_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_vayne19.png"
   },
-  "kennen": {
-   "name": "ケネン",
+  "vi": {
+   "name": "ヴァイ",
    "cost": 5,
-   "traits": [
-    "inferno",
-    "executioner"
-   ],
-   "role": "",
-   "range": 2.0,
-   "ability": {
-    "name": "ファイアストーム",
-    "description": "チャージを行い、燃焼状態の敵1体ごとに（数値）の魔力を獲得する。その後、（数値）秒間、耐久値（数値）のシールドを獲得し、近くにいる敵集団の間を走り抜けて、それぞれの敵に（数値）の魔法ダメージを与える。\n\n走り抜けた後、（数値）マスの火炎嵐を発生させ、（数値）秒かけて、命中したすべての敵に合計（数値）の魔法ダメージを分散して与える。"
-   },
-   "icon": "assets/characters/tft18_kennen/tft18_kennen_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_vi19.png"
   },
-  "aphelios": {
-   "name": "アフェリオス",
-   "cost": 4,
-   "traits": [
-    "lunar",
-    "rapidfire"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "月光の猛攻撃",
-    "description": "セヴェラムを装備し、（数値）秒かけて対象を（数値）回斬りつける。各攻撃は（数値）の物理ダメージを与える。\n\n猛攻撃の終了後、爆風を放ち、半径2マス以内のすべての敵に（数値）の物理ダメージを分散して与える。"
-   },
-   "icon": "assets/characters/tft18_aphelios/tft18_aphelios_square.tex"
-  },
-  "diana": {
-   "name": "ダイアナ",
+  "viego": {
+   "name": "ヴィエゴ",
    "cost": 3,
-   "traits": [
-    "lunar",
-    "slayer",
-    "vanguard"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "蒼白のバリア",
-    "description": "（数値）秒間、耐久値（数値）のシールドを獲得し、2マス以内の敵に（数値）個の月光のオーブを分散して送り出す。オーブはそれぞれ（数値）の魔法ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_diana/tft18_diana_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_viego19.png"
   },
-  "alune": {
-   "name": "アルーン",
+  "vladimir": {
+   "name": "ブラッドミア",
    "cost": 5,
-   "traits": [
-    "alune_unique_trait",
-    "lunar",
-    "spellweaver"
-   ],
-   "role": "魔法スキル型",
-   "range": 4.0,
-   "ability": {
-    "name": "崩月",
-    "description": "（数値）最も近い敵に（数値）個の月の破片を降らせ、それぞれに（数値）の魔法ダメージを与える。\n\n満月の場合、代わりに月を盤上に落とし、すべての敵に分割して（数値）の魔法ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_alune/hud/tft18_alune_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_vladimir19.png"
   },
-  "leona": {
-   "name": "レオナ",
+  "wukong": {
+   "name": "ウーコン",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_wukong19.png"
+  },
+  "xayah": {
+   "name": "ザヤ",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_xayah19.png"
+  },
+  "yasuo": {
+   "name": "ヤスオ",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_yasuo19.png"
+  },
+  "yone": {
+   "name": "ヨネ",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_yone19.png"
+  },
+  "yorick": {
+   "name": "ヨリック",
+   "cost": 4,
+   "traits": [],
+   "icon": "tft-champion/da_yorick19.png"
+  },
+  "yunara": {
+   "name": "ユナラ",
    "cost": 1,
-   "traits": [
-    "solar",
-    "defender"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "シールドバッシュ",
-    "description": "自動効果: 戦闘開始時に（数値）の追加物理防御と魔法防御を獲得する。この効果は（数値）秒かけて減衰する。\n\n発動効果: 現在の対象をバッシュして（数値）の魔法ダメージを与え、（数値）秒間スタンさせる。"
-   },
-   "icon": "assets/characters/tft18_leona/tft18_leona_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_yunara19.png"
   },
-  "kayle": {
-   "name": "ケイル",
-   "cost": 2,
-   "traits": [
-    "solar",
-    "rapidfire"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "太陽の審判",
-    "description": "自動効果: ケイルが自身のスターレベルに応じて「超越」し、スタックするボーナスを獲得する。\n\n1回目の超越: 通常攻撃が（数値）の追加魔法ダメージを与える。\n2回目の超越: 通常攻撃が命中した敵に（数値）秒間、（数値）%の細断を付与する。\n3回目の超越: 通常攻撃が波動を放ち、命中した他の全ユニットに（数値）の魔法ダメージを与える。\n4回目の超越: 射程が無限になる。（数値）回おきに波動が大幅に広がる。\n\n細断: 魔法防御を低下させる"
-   },
-   "icon": "assets/characters/tft18_kayle/tft18_kayle_square.tex"
-  },
-  "sejuani": {
-   "name": "セジュアニ",
-   "cost": 2,
-   "traits": [
-    "solar",
-    "juggernaut"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "太陽の怒り",
-    "description": "（数値）秒間、耐久値（数値） のシールドを獲得する。その後、扇形範囲を斬りつけて（数値）の魔法ダメージを与え、さらに直線上を攻撃して命中した敵に（数値）の魔法ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_sejuani/tft18_sejuani_square.tex"
-  },
-  "kha_zix": {
-   "name": "カ＝ジックス",
-   "cost": 3,
-   "traits": [
-    "rival"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "甘美なる恐怖",
-    "description": "（数値）マス以内で最も遠い敵に飛びかかり、（数値）の魔法ダメージを与える。隣接する味方がいない場合、代わりに（数値）の魔法ダメージを与え、マナを（数値）獲得する。{Augment.Variant.RivalsAugment.AbilityTooltip}"
-   },
-   "icon": "assets/characters/tft18_khazix/tft18_khazix_square.tex"
-  },
-  "rengar": {
-   "name": "レンガー",
-   "cost": 3,
-   "traits": [
-    "rival"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "逆上",
-    "description": "（数値）マス以内で体力の割合が最も低い敵に跳びかかって突き刺し、（数値）の物理ダメージを与える。その後、体力を（数値）回復する。この効果は対象の減少体力に応じて最大（数値）まで増加する。{Augment.Variant.RivalsAugment.AbilityTooltip}"
-   },
-   "icon": "assets/characters/tft18_rengar/tft18_rengar_square.tex"
-  },
-  "kog_maw": {
-   "name": "コグ＝マウ",
-   "cost": 3,
-   "traits": [
-    "caustic",
-    "adaptor",
-    "invoker"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "雨の空撃砲",
-    "description": "アダプター : 対象とその最も近くにいる他の敵に酸を発射し、（数値）の物理ダメージを与える。最大体力が（数値）未満の敵には、代わりに（数値）の物理ダメージを与える。\n\nアダプター: 敵に継続ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_kogmaw/tft18_kogmaw_square.tex"
-  },
-  "zyra": {
-   "name": "ザイラ",
+  "yuumi": {
+   "name": "ユーミ",
    "cost": 4,
-   "traits": [
-    "zyra_unique_trait",
-    "summoner"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "狂い咲き",
-    "description": "フィールドに（数値）本の植物を出現させ、最も近くにいる敵を（数値）回攻撃させる。各攻撃は（数値） の魔法ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_zyra/tft18_zyra_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_yuumi19.png"
   },
-  "fiddlesticks": {
-   "name": "フィドルスティックス",
-   "cost": 3,
-   "traits": [
-    "flora_fatalis",
-    "defender",
-    "spellweaver"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "収穫",
-    "description": "最も近くにいる敵（数値）体の魔法防御を（数値）低下させる。その後、（数値）秒かけて対象の生命力を吸収し、自身は（数値）の体力を回復して、それぞれの対象に（数値）の魔法ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_fiddlesticks/tft18_fiddlesticks_square.tex"
-  },
-  "soraka": {
-   "name": "ソラカ",
+  "zac": {
+   "name": "ザック",
    "cost": 4,
-   "traits": [
-    "flora_fatalis",
-    "executioner"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "星のささやき",
-    "description": "現在の対象に星を降らせ、（数値） の魔法ダメージを与える。その対象にすでに星が降っていた場合は追加で星を（数値）個降らせ、それぞれ（数値） の魔法ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_soraka/tft18_soraka_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_zac19.png"
   },
-  "taric": {
-   "name": "タリック",
+  "zeri": {
+   "name": "ゼリ",
    "cost": 5,
-   "traits": [
-    "emerald",
-    "vanguard"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "エメラルド レディアンス",
-    "description": "自動効果: タリックか、そのペアになった味方の体力が初めて（数値）を下回ると、両者からエメラルドの気が放たれ、（数値）マス以内の味方に（数値）秒間、耐久値（数値） のシールドを付与する。\n\n発動効果: 体力を（数値） 回復する。タリックおよびそのペアになった味方は、次の通常攻撃（数値）回の間、（数値） の追加魔法ダメージを獲得する。"
-   },
-   "icon": "assets/characters/tft18_taric/tft18_taric_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_zeri19.png"
   },
-  "ivern": {
-   "name": "アイバーン",
-   "cost": 5,
-   "traits": [
-    "greenfather"
-   ],
-   "role": "",
-   "range": 3.0,
-   "ability": {
-    "name": "タネバクダン",
-    "description": "自動効果: このスキルによるシールドは、「正確無比」でクリティカルが発生する。\n\n発動効果: （数値）体の味方に（数値）秒間、耐久値（数値）のシールドと（数値）のダメージ増加を付与する。その後、その味方に隣接する敵に（数値）の魔法ダメージを与える。（数値）回発動するごとに、対象にスタックする攻撃速度を（数値）付与する。"
-   },
-   "icon": "assets/characters/tft18_ivern/hud/tft18_ivern_square.tex"
-  },
-  "lux": {
-   "name": "ラックス",
-   "cost": 5,
-   "traits": [
-    "lux_unique_trait"
-   ],
-   "role": "",
-   "range": 6.0,
-   "ability": {
-    "name": "ファイナルスパーク",
-    "description": "自動効果: スキル使用時、ラックスと特性を共有するすべての味方がマナを（数値）獲得する。\n\n発動効果: 最も敵が多い集団に向かってレーザーを発射し、（数値）魔法ダメージを与える。命中した敵1体につき、このダメージは（数値）ずつ減少する。"
-   },
-   "icon": "assets/characters/tft18_lux/tft18_lux_square.tex"
-  },
-  "alistar": {
-   "name": "アリスター",
-   "cost": 2,
-   "traits": [
-    "elderwood",
-    "brawler"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "戦士の咆哮",
-    "description": "咆哮をあげて体力を（数値）回復し、行動妨害効果を取り除き、最も残り体力の割合が低い味方2体を（数値） 回復させる。その後現在の対象を強打して（数値）の魔法ダメージを与え、（数値）秒間スタンさせる。"
-   },
-   "icon": "assets/characters/tft18_alistar/tft18_alistar_square.tex"
-  },
-  "draven": {
-   "name": "ドレイヴン",
-   "cost": 5,
-   "traits": [
-    "draven_unique_trait"
-   ],
-   "role": "",
-   "range": 6.0,
-   "ability": {
-    "name": "死の車輪",
-    "description": "自動効果: 通常攻撃が範囲内のランダムな敵を標的にして「出血」を付与し、（数値）秒かけて（数値）の物理ダメージを与える。通常攻撃のたびに（数値）の確率で、（数値）の追加物理ダメージを与え、（数値）の「出血」を付与するようになる。\n\n発動効果:最も「出血」スタックが多い敵に向かって、巨大な斧を2本投げつける。命中した敵に（数値）の物理ダメージを与え、「出血」を消費して残りのダメージを即座に与える。その後、両斧は命中した敵に（数値）の物理ダメージを与えながら自身の手元に戻る。敵に命中しなかった場合、消費したマナの（数値）を返還する。"
-   },
-   "icon": "assets/characters/tft18_draven/tft18_draven_square.tex"
-  },
-  "elder_dragon": {
-   "name": "エルダードラゴン",
-   "cost": 5,
-   "traits": [
-    "apex_predator",
-    "riftbeast"
-   ],
-   "role": "",
-   "range": 2.0,
-   "ability": {
-    "name": "比類なき熱",
-    "description": "自動効果: 通常攻撃が、対象に隣接する敵にも（数値）のダメージを与える。\n\n発動効果: 無敵となって空中へ飛び上がる。戻ってきた時、すべての敵を（数値）秒間スタンさせ、（数値）のオムニヴァンプを獲得し、（数値）秒間発火状態にする。発火状態の敵は毎秒最大体力の（数値）にあたる物理ダメージを受ける。このスキルが「フレイムブレス」に置き換えられ、即座に発動する。\n\nフレイムブレス: 対象を通る一直線上にいる最も多くの敵に炎を吐き、（数値）の物理ダメージを与える。炎は敵に命中するたびにダメージが（数値）減少する(最小（数値）)。敵を（数値）秒間発火状態にさせる。\n\nエルダードラゴンのバフ: 体力が（数値）未満の敵にダメージを与えると、その敵をキルする。"
-   },
-   "icon": "assets/characters/tft18_elderdragon/hud/tft18_elderdragon_square.tex"
-  },
-  "karma": {
-   "name": "カルマ",
+  "ziggs": {
+   "name": "ジグス",
    "cost": 1,
-   "traits": [
-    "blossom",
-    "spellweaver"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "カルマの絆",
-    "description": "現在の対象と繋がり、（数値）秒かけて（数値）の魔法ダメージを与える。その後、その対象の周囲に爆発的な力を解き放ち、（数値）マス以内のすべての敵に（数値）の魔法ダメージを与え、（数値）秒間（数値）%のスロウ効果を付与する。\n\nスロウ効果: 攻撃速度が低下する"
-   },
-   "icon": "assets/characters/tft18_karma/tft18_karma_square.tex"
+   "traits": [],
+   "icon": "tft-champion/da_ziggs19.png"
   },
-  "leblanc": {
-   "name": "ルブラン",
-   "cost": 2,
-   "traits": [
-    "elderwood",
-    "spellweaver"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "鏡像",
-    "description": "自動効果: プレイヤーとの戦闘後、最も強いルブランが（数値）の確率で盤面にいる味方1体のコピーを作り出す。この確率はテイクダウンごとに（数値）増加する。\n\n発動効果: 現在の対象に鏡像を放ち、（数値）の魔法ダメージを与え、隣接する敵には（数値）を与える。"
-   },
-   "icon": "assets/characters/tft18_leblanc/tft18_leblanc_square.tex"
-  },
-  "master_yi": {
-   "name": "マスター・イー",
-   "cost": 3,
-   "traits": [
-    "blossom",
-    "adaptor"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "ウージュースタイル",
-    "description": "自動効果: 通常攻撃が3回ごとに「ダブルストライク」になる。キルまたはアシストを獲得すると、移動速度が大幅に増加する。\n\nアダプター: 「ダブルストライク」を行うたびに、攻撃速度が（数値）増加するスタックを獲得する。\n\nアダプター: 「ダブルストライク」が追加ダメージを与え、自身の体力を回復する。"
-   },
-   "icon": "assets/characters/tft18_masteryi/tft18_masteryi_square.tex"
-  },
-  "shen": {
-   "name": "シェン",
-   "cost": 2,
-   "traits": [
-    "inferno",
-    "defender"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "内気功",
-    "description": "（数値）秒間、シェンに耐久値（数値） のシールドを、周囲のダメージを負った味方1体に耐久値（数値） のシールドを付与する。両者は次の（数値）回の通常攻撃における攻撃速度が（数値）増加し、（数値） の追加魔法ダメージを与える。"
-   },
-   "icon": "assets/characters/tft18_shen/tft18_shen_square.tex"
-  },
-  "warwick": {
-   "name": "ワーウィック",
-   "cost": 2,
-   "traits": [
-    "blackthorn",
-    "slayer"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "野獣の牙",
-    "description": "現在の対象に噛みつき、（数値） の物理ダメージを与え、与えたダメージの（数値） にあたる体力を回復する。戦闘終了まで攻撃速度が（数値）増加する。"
-   },
-   "icon": "assets/characters/tft18_warwick/tft18_warwick_square.tex"
-  },
-  "camille": {
-   "name": "カミール",
+  "zoe": {
+   "name": "ゾーイ",
    "cost": 1,
-   "traits": [
-    "coven",
-    "slayer"
-   ],
-   "role": "",
-   "range": 1.0,
-   "ability": {
-    "name": "ディフェンシブスイープ",
-    "description": "対象を切り裂いて（数値）の物理ダメージを与え、（数値）秒間、耐久値（数値）のシールドを獲得する。"
-   },
-   "icon": "assets/characters/tft18_camille/tft18_camille_square.tex"
-  },
-  "crimson_raptor": {
-   "name": "ママ鳥",
-   "cost": 3,
-   "traits": [
-    "riftbeast",
-    "summoner",
-    "rapidfire"
-   ],
-   "role": "",
-   "range": 4.0,
-   "ability": {
-    "name": "フロックファミリー",
-    "description": "周辺に（数値）秒間、対象指定不可のミニヒナ鳥を4体召喚する。ママ鳥が攻撃するたびにミニヒナ鳥も同じ敵を攻撃し、（数値）の物理ダメージを与える。\n\nオレンジバフ: 物理ダメージを与えると、敵の物理防御を（数値）低下させる。"
-   },
-   "icon": "assets/characters/tft18_raptor/tft18_crimsonraptor_teamplanner_splash.tex"
+   "traits": [],
+   "icon": "tft-champion/da_zoe19.png"
   }
  },
  "traits": {
-  "elderwood": {
-   "name": "エルダーウッド",
-   "tiers": [
-    3,
-    5,
-    7,
-    9,
-    11
-   ],
-   "description": "配置可能な「エルダーウッド」の植物を獲得する。\n(3) 「ストーンバークの木」と「ライフブロッサム」をそれぞれ1本\n(5) 2本目の「ストーンバークの木」を獲得し、「ストーンバークの木」の体力が（数値）増加する\n(7) さらに、「ディープウッド プロテクター」を獲得する\n(9) 植物が★2になる\n(11) 植物が★3になり、森が息づき始める",
-   "icon": "assets/ux/traiticons/trait_icon_18_elderwood.tex"
+  "akali_true_damage_unique_trait": {
+   "name": "フリースタイル",
+   "unique": true,
+   "icon": "tft-trait/da_akali_truedamage19_uniquetrait.png"
   },
-  "lux_unique_trait": {
-   "name": "アバター",
-   "tiers": [
-    1
-   ],
-   "description": "ベンチまたはボード上に「アバター」がいると、自分のショップの他のすべての「アバター」がその「アバター」の特性に変化する。\n\n選んだ「アバター」の特性は特性ボーナスにおいて2体分としてカウントされる。",
-   "icon": "assets/ux/traiticons/trait_icon_18_avatar.tex"
+  "alistar_unique_trait": {
+   "name": "カントリー",
+   "unique": true,
+   "icon": "tft-trait/da_alistar19_uniquetrait.png"
   },
-  "slayer": {
-   "name": "ラヴィジャー",
-   "tiers": [
-    2,
-    4,
-    6
-   ],
-   "description": "「ラヴィジャー」は10%のオムニヴァンプを獲得する。さらに、「ラヴィジャー」は追加ダメージを与える。体力が（数値）%未満のユニットに対しては、この効果が2倍になる。\n(2) （数値）%の追加ダメージ\n(4) （数値）%の追加ダメージ\n(6) （数値）%の追加ダメージ",
-   "icon": "assets/ux/traiticons/trait_icon_18_ravager.tex"
+  "amumu_unique_trait": {
+   "name": "エモ",
+   "unique": true,
+   "icon": "tft-trait/da_amumu19_uniquetrait.png"
   },
-  "draven_unique_trait": {
-   "name": "バウンティーシーカー",
-   "tiers": [
-    1
-   ],
-   "description": "バウンティーを選択。最も強いドレイヴンがバウンティーを進め、その報酬を獲得できる。バウンティーを達成したら、次のバウンティーを選択。",
-   "icon": "assets/ux/traiticons/trait_icon_18_bountyseeker.tex"
+  "arcanist": {
+   "name": "アルカニスト",
+   "unique": false,
+   "icon": "tft-trait/da_arcanist19.png"
   },
-  "solar": {
-   "name": "ソーラー",
-   "tiers": [
-    3
-   ],
-   "description": "(3) 味方チャンピオンが最大体力の5%にあたるシールドを獲得し、8%の追加魔法ダメージを与える。異なる★3チャンピオン1体ごとに追加ボーナスを獲得する:\n\n1: ★3ユニット1体ごとにシールドと魔法ダメージが（数値）%増加する。\n（数値）: （数値）% および（数値）\n（数値）: 追加魔法ダメージの（数値）%を確定ダメージに変換する。\n（数値）: 戦闘中、（数値）秒ごとに★3チャンピオン1体が★4にレベルアップする。",
-   "icon": "assets/ux/traiticons/trait_icon_18_solar.tex"
+  "baron_nashor_unique_trait": {
+   "name": "ワン モンスター バンド",
+   "unique": true,
+   "icon": "tft-trait/da_baronnashor19_uniquetrait.png"
   },
-  "sprykin": {
-   "name": "スプライキン",
-   "tiers": [
-    3,
-    5,
-    7
-   ],
-   "description": "「大きなモフモフのお友達」を獲得する。「大きなモフモフのお友達」に「スプライキン」をドロップしてライダーを選ぶ。\n(3) ライダーは15% と15% を獲得する\n(5) 40%  35% を獲得し、「大きなモフモフのお友達」のスキルの（数値）%が「スプライキン」チャンピオンに適用される\n(7) 55%  55% を獲得し、「大きなモフモフのお友達」のスキルの（数値）%が「スプライキン」チャンピオンに適用される",
-   "icon": "assets/ux/traiticons/trait_icon_18_sprykin.tex"
+  "bodyguard": {
+   "name": "ボディーガード",
+   "unique": false,
+   "icon": "tft-trait/da_bodyguard19.png"
   },
-  "adaptor": {
-   "name": "アダプター",
-   "tiers": [
-    2,
-    3,
-    4
-   ],
-   "description": "インネイト: 「アダプター」のスキルは、攻撃力と魔力のどちらが高いかによって変化する。\n\n「アダプター」は、高い方のステータスに応じて魔力か攻撃力を獲得する。\n(2) （数値）%/\n(3) （数値）%/\n(4) （数値）%/",
-   "icon": "assets/ux/traiticons/trait_icon_18_adaptor.tex"
+  "choreographer": {
+   "name": "コレオグラファー",
+   "unique": false,
+   "icon": "tft-trait/da_choreographer19.png"
   },
-  "coven": {
-   "name": "魔女",
-   "tiers": [
-    3,
-    4,
-    5,
-    7
-   ],
-   "description": "チャンピオンをキルすると「エッセンス」を獲得する。対人戦に敗北するとより多くのエッセンスを獲得する。\n\n最初は（数値）エッセンスから始まり、エッセンスを報酬に変換するか、さらに集め続けるかを選択できる。各報酬の獲得に必要なエッセンス量は、段階的に増加する。\n(3) キルごとに（数値）エッセンス、敗北ごとに（数値）エッセンス\n(4) キルごとに（数値）、敗北ごとに（数値）\n(5) キルごとに（数値）、敗北ごとに（数値）\n(7) キルごとに（数値）、敗北ごとに（数値）",
-   "icon": "assets/ux/traiticons/trait_icon_18_coven.tex"
+  "collab": {
+   "name": "コラボ",
+   "unique": false,
+   "icon": "tft-trait/da_collab19.png"
   },
-  "eclipse": {
-   "name": "エクリプス",
-   "tiers": [],
-   "description": "戦闘開始から8秒後、「エクリプス」が最も体力の低い敵をキルする。この効果は（数値）秒ごとに繰り返される。",
-   "icon": "assets/ux/traiticons/trait_icon_18_eclipse.tex"
+  "demon_vision": {
+   "name": "ロック",
+   "unique": false,
+   "icon": "tft-trait/da_demonvision19.png"
   },
-  "hunter": {
-   "name": "ハンター",
-   "tiers": [
-    2,
-    3,
-    4,
-    5
-   ],
-   "description": "「ハンター」の攻撃力が増加する。「ハンター」が対象を（数値）秒間切り替えなかったとき、10%のダメージ増加効果を獲得する。\n(2) （数値）%\n(3) （数値）%\n(4) （数値）%\n(5) （数値）%",
-   "icon": "assets/ux/traiticons/trait_icon_18_hunter.tex"
+  "drmundo_unique_trait": {
+   "name": "レコード界の大物",
+   "unique": true,
+   "icon": "tft-trait/da_drmundo19_uniquetrait.png"
   },
-  "maokai_unique_trait": {
-   "name": "原生林",
-   "tiers": [
-    1
-   ],
-   "description": "（数値）マス以内の敵がキルされると、最も強い「原生林」のチャンピオンの最大体力が恒久的に（数値）増加する。\n\n現在の増加量: 0",
-   "icon": "assets/ux/traiticons/trait_icon_18_oldgrowth.tex"
+  "edm": {
+   "name": "EDM",
+   "unique": false,
+   "icon": "tft-trait/da_edm19.png"
   },
-  "battlemage": {
-   "name": "モノリス",
-   "tiers": [
-    1
-   ],
-   "description": "「モノリス」を攻撃対象としている敵1体ごとに、物理防御と魔法防御が10増加する。",
-   "icon": "assets/ux/traiticons/trait_icon_18_monolith.tex"
+  "encore": {
+   "name": "アンコール",
+   "unique": false,
+   "icon": "tft-trait/da_encore19.png"
   },
-  "primal": {
-   "name": "プライマル",
-   "tiers": [
-    2,
-    4
-   ],
-   "description": "4つの「プライマルの祝福」から1つを選択。\n(2)\n(4)",
-   "icon": "assets/ux/traiticons/trait_icon_18_primal.tex"
+  "frontman": {
+   "name": "フロントマン",
+   "unique": false,
+   "icon": "tft-trait/da_frontman19.png"
   },
-  "greenfather": {
-   "name": "翠の父",
-   "tiers": [
-    1
-   ],
-   "description": "最も強いアイバーンがスキルを使用すると（数値）個の種を獲得し、さらに戦闘ごとに（数値）個獲得する。アイバーンは（数値）個の種を使ってボード上にマスを生み出して、マス上のユニットにボーナスを付与する。\n\n種: 0 / （数値）\n\n現在のバイオーム:",
-   "icon": "assets/ux/traiticons/trait_icon_18_greenfather.tex"
+  "garen_unique_trait": {
+   "name": "シンセウェーブ",
+   "unique": true,
+   "icon": "tft-trait/da_garen19_uniquetrait.png"
   },
-  "invoker": {
-   "name": "インヴォーカー",
-   "tiers": [
-    2,
-    3,
-    4,
-    5
-   ],
-   "description": "味方チームがマナ自動回復を獲得する。「インヴォーカー」は回復量が増加する。\n(2) 1  | （数値）\n(3) 1  | （数値）\n(4) 2  | （数値）\n(5) 2  | （数値）",
-   "icon": "assets/ux/traiticons/trait_icon_18_invoker.tex"
+  "glitter_bomb": {
+   "name": "ハイパーポップ",
+   "unique": false,
+   "icon": "tft-trait/da_glitterbomb19.png"
   },
-  "rapidfire": {
-   "name": "ラピッドファイア",
-   "tiers": [
-    2,
-    3,
-    4,
-    5
-   ],
-   "description": "味方チームの攻撃速度が（数値）%増加する。「ラピッドファイア」チャンピオンは、通常攻撃を行うたびにさらに増加する(最大10スタック)。\n(2) 通常攻撃ごとに+3%\n(3) 通常攻撃ごとに+5%\n(4) 通常攻撃ごとに+7%\n(5) 通常攻撃ごとに+10%",
-   "icon": "assets/ux/traiticons/trait_icon_18_rapidfire.tex"
+  "gwen_unique_trait": {
+   "name": "メロディーハート",
+   "unique": true,
+   "icon": "tft-trait/da_gwen19_uniquetrait.png"
+  },
+  "heartsteel": {
+   "name": "Heartsteel",
+   "unique": false,
+   "icon": "tft-trait/da_heartsteel19.png"
+  },
+  "heavenscale": {
+   "name": "グォ・フォン",
+   "unique": false,
+   "icon": "tft-trait/da_heavenscale19.png"
+  },
+  "hitmaker": {
+   "name": "ヒットメーカー",
+   "unique": false,
+   "icon": "tft-trait/da_hitmaker19.png"
+  },
+  "illbeats": {
+   "name": "ILLBEATS",
+   "unique": false,
+   "icon": "tft-trait/da_illbeats19.png"
+  },
+  "ionic_spark": {
+   "name": "Ionic Spark",
+   "unique": false,
+   "icon": "tft-trait/da_ionicspark19.png"
+  },
+  "janna_unique_trait": {
+   "name": "風の祝福",
+   "unique": true,
+   "icon": "tft-trait/da_janna19_uniquetrait.png"
+  },
+  "jazz": {
+   "name": "ジャズ",
+   "unique": false,
+   "icon": "tft-trait/da_jazz19.png"
   },
   "juggernaut": {
    "name": "ジャガーノート",
-   "tiers": [
-    2,
-    4,
-    6
-   ],
-   "description": "味方チームの耐久力が増加する。「ジャガーノート」はより多く増加する。\n(2) （数値）% または（数値）%\n(4) （数値）% または（数値）%\n(6) （数値）% または（数値）%",
-   "icon": "assets/ux/traiticons/trait_icon_18_juggernaut.tex"
+   "unique": false,
+   "icon": "tft-trait/da_juggernaut19.png"
   },
-  "inferno": {
-   "name": "インフェルノ",
-   "tiers": [
-    2,
-    3,
-    5,
-    7
-   ],
-   "description": "「インフェルノ」のダメージは3秒間、敵に燃焼と負傷を付与する。「インフェルノ」による燃焼はその他の燃焼効果とスタックする。\n(2) （数値）%の燃焼、33%の負傷\n(3) 戦闘後、「インフェルノ」チャンピオンがいないショップのスロット（数値）つに火がつき、1ティア高いチャンピオンが出現する\n(5) ショップのスロット（数値）つに火がつく、（数値）%の燃焼\n(7) ショップのスロット（数値）つに火がつく、（数値）%の燃焼",
-   "icon": "assets/ux/traiticons/trait_icon_18_inferno.tex"
+  "kda": {
+   "name": "K/DA",
+   "unique": false,
+   "icon": "tft-trait/da_kda19.png"
   },
-  "alune_unique_trait": {
-   "name": "同調",
-   "tiers": [
-    1
-   ],
-   "description": "発動するたび、最も強力なアルーンが月の満ち欠けにおける次の段階へと移行する。月が半月以下の間は、味方チームの耐久力が5%増加する。半月より大きい場合、味方チームが7%のダメージ増加効果を獲得する。",
-   "icon": "assets/ux/traiticons/trait_icon_18_attuned.tex"
+  "malzahar_unique_trait": {
+   "name": "コンポーザー",
+   "unique": true,
+   "icon": "tft-trait/da_malzahar19_uniquetrait.png"
   },
-  "rival": {
-   "name": "ライバル",
-   "tiers": [
-    1,
-    1,
-    2
-   ],
-   "description": "(1) 「ライバル」を1体配置した場合のみ発動する。\n\n「ライバル」はキルまたはアシストを獲得するとスタックを得る。他の「ライバル」からキルまたはアシストを獲得した場合は3スタック獲得する。\n(1) 「ライバル」はキルまたはアシストを獲得するとスタックを得る。他の「ライバル」からキルまたはアシストを獲得した場合は3スタック獲得する。\n\nキルまたはアシストを獲得するとカ＝ジックスが進化し、「エクセキューショナー」、「ラピッドファイア」、「ラヴィジャー」、「スペルウィーバー」の中から任意の特性を1つ恒久的に獲得する。\n\nキルまたはアシストを（数値）回獲得するたびに、（数値）/（数値）/（数値）ゴールドを獲得する。（数値）回キルまたはアシストを達成すると、それ以降は達成するたびに味方チームの攻撃力が（数値）%+（数値）%増加する。\n\nカ＝ジックスのキルまたはアシスト: 0 / 0\nレンガーのキルまたはアシスト: 0\n獲得ゴールド: 0\n(2) 「ライバル」は一緒にボード上に配置可能。スキルが互いにボーナスを付与する。",
-   "icon": "assets/ux/traiticons/trait_icon_18_rival.tex"
+  "manager": {
+   "name": "マネージャー",
+   "unique": false,
+   "icon": "tft-trait/da_manager19.png"
   },
-  "vanguard": {
-   "name": "ヴァンガード",
-   "tiers": [
-    2,
-    4,
-    6
-   ],
-   "description": "戦闘開始時、および体力が50%未満になると、「ヴァンガード」は10秒間、自身の最大体力に応じたシールドを獲得する。\n(2) 最大体力の18%\n(4) 最大体力の30%\n(6) 最大体力の40%シールド獲得中は耐久力が（数値）%増加する。",
-   "icon": "assets/ux/traiticons/trait_icon_18_vanguard.tex"
+  "miss_fortune_unique_trait": {
+   "name": "8ビット",
+   "unique": true,
+   "icon": "tft-trait/da_missfortune19_uniquetrait.png"
   },
-  "brawler": {
-   "name": "ブローラー",
-   "tiers": [
-    2,
-    4,
-    6
-   ],
-   "description": "味方チームの最大体力が（数値）増加する。「ブローラー」はより多く増加する。\n(2) （数値）%\n(4) （数値）%\n(6) （数値）%",
-   "icon": "assets/ux/traiticons/trait_icon_18_brawler.tex"
+  "mosher": {
+   "name": "スレイヤー",
+   "unique": false,
+   "icon": "tft-trait/da_mosher19.png"
   },
-  "blackthorn": {
-   "name": "ブラックソーン",
-   "tiers": [
-    2,
-    4,
-    6
-   ],
-   "description": "「ブラックソーン」のマス上の味方が戦闘開始前に生贄となり、味方チャンピオンに体力を付与する。\n\n「ブラックソーン」のチャンピオンは、生贄の役割、スターレベル、コストに応じて追加ステータスを得る。\n(2) 175\n(4) 350 、ボーナスが30%増加\n(6) 600 、ボーナスが50%増加",
-   "icon": "assets/ux/traiticons/trait_icon_18_oldgod.tex"
+  "mystic_instrument": {
+   "name": "神秘の楽器",
+   "unique": false,
+   "icon": "tft-trait/da_mysticinstrument19.png"
   },
-  "executioner": {
-   "name": "エクセキューショナー",
-   "tiers": [
-    2,
-    3,
-    4
-   ],
-   "description": "(2) 「エクセキューショナー」は正確無比と15%のクリティカル率を獲得する。\n(3) さらに、敵は3秒かけて（数値）%の追加確定ダメージを受ける出血状態になる。\n(4) 出血ダメージが（数値）%に増加する。",
-   "icon": "assets/ux/traiticons/trait_icon_18_executioner.tex"
+  "nidalee_unique_trait": {
+   "name": "マリアッチ",
+   "unique": true,
+   "icon": "tft-trait/da_nidalee19_uniquetrait.png"
   },
-  "apex_predator": {
-   "name": "捕食者の頂点",
-   "tiers": [
-    1
-   ],
-   "description": "エルダードラゴンはチームスロットを2つ使用し、「リフトビースト」の特性カウントが+2になる。",
-   "icon": "assets/ux/traiticons/trait_icon_18_apexpredator.tex"
+  "nunu_unique_trait": {
+   "name": "ディスコ",
+   "unique": true,
+   "icon": "tft-trait/da_nunu19_uniquetrait.png"
   },
-  "riftbeast": {
-   "name": "リフトビースト",
-   "tiers": [
-    3,
-    5,
-    7,
-    10
-   ],
-   "description": "(3) 「アルファマーク」を使ってリフトビーストに固有のバフを付与する\n(5) （数値）戦ごとに、次のショップがリフトビーストで溢れかえる。\n(7) 戦闘開始時と5秒ごとに、リフトビーストが成長して次を獲得:\n（数値）%  （数値）%  （数値）%\n+（数値）  +（数値）  +（数値）  +（数値）\n(10) チームサイズ+2",
-   "icon": "assets/ux/traiticons/trait_icon_18_riftbeast.tex"
+  "ocean_song": {
+   "name": "ビーチポップ",
+   "unique": false,
+   "icon": "tft-trait/da_oceansong19.png"
   },
-  "caustic": {
-   "name": "腐敗",
-   "tiers": [
-    1
-   ],
-   "description": "「腐敗」がダメージを与えると、4秒間、敵に30%の「細断」と「分解」を付与する。\n\n細断: 魔法防御を低下させる。\n分解: 物理防御を低下させる。",
-   "icon": "assets/ux/traiticons/trait_icon_18_caustic.tex"
+  "pentakill": {
+   "name": "Pentakill",
+   "unique": false,
+   "icon": "tft-trait/da_pentakill19.png"
   },
-  "fae": {
-   "name": "フェイ",
-   "tiers": [
-    2,
-    4
-   ],
-   "description": "味方チームのダメージ、回復、シールドは妖精をおびき寄せる。\n\n各妖精は「フェイ」のチャンピオンの攻撃力と魔力を増加させ、体力が50%未満になると、妖精1匹ごとに体力が回復する。\n(2) 4.5% および3%の回復。\n(4) 7% および5%の回復。妖精を7匹おびき寄せると、ゴールドを付与する黄金の妖精をおびき寄せられるようになる。",
-   "icon": "assets/ux/traiticons/trait_icon_18_fae.tex"
+  "prodigy": {
+   "name": "プロディジー",
+   "unique": false,
+   "icon": "tft-trait/da_prodigy19.png"
   },
-  "lunar": {
-   "name": "ルナー",
-   "tiers": [
-    2,
-    3,
-    4,
-    5
-   ],
-   "description": "「ルナー」チャンピオンとそれに隣接する味方の攻撃速度と魔力が増加する。「ルナー」チャンピオンは（数値）%多く増加する。\n(2) 7% 、7%\n(3) 10% 、12%\n(4) 14% 、16%\n(5) 18% 、20%",
-   "icon": "assets/ux/traiticons/trait_icon_18_lunar.tex"
+  "rakan_unique_trait": {
+   "name": "ボーイバンド",
+   "unique": true,
+   "icon": "tft-trait/da_rakan19_uniquetrait.png"
   },
-  "defender": {
-   "name": "ディフェンダー",
-   "tiers": [
-    2,
-    4,
-    6
-   ],
-   "description": "味方チームの物理防御と魔法防御が（数値）増加する。「ディフェンダー」はより多く増加する。\n(2) （数値）\n(4)  （数値）\n(6)  （数値）",
-   "icon": "assets/ux/traiticons/trait_icon_18_defender.tex"
+  "rell_unique_trait": {
+   "name": "ビートマスター",
+   "unique": true,
+   "icon": "tft-trait/da_rell19_uniquetrait.png"
   },
-  "spellweaver": {
-   "name": "スペルウィーバー",
-   "tiers": [
-    2,
-    4,
-    6
-   ],
-   "description": "味方チームの魔力が10%増加する。「スペルウィーバー」はさらに増加する。さらに、「スペルウィーバー」がスキルを使用するたびに、魔力が追加で増加する。\n(2) （数値）% 、+スキル使用ごとに1%\n(4) （数値）% 、+スキル使用ごとに1%\n(6) （数値）% 、+スキル使用ごとに2%",
-   "icon": "assets/ux/traiticons/trait_icon_18_spellweaver.tex"
+  "renegade": {
+   "name": "反逆者",
+   "unique": false,
+   "icon": "tft-trait/da_renegade19.png"
   },
-  "zyra_unique_trait": {
-   "name": "ソーンメイデン",
-   "tiers": [
-    1
-   ],
-   "description": "味方チームの耐久力が5%増加する。ザイラの植物が（数値）体以上生存している場合は（数値）%まで増加する。",
-   "icon": "assets/ux/traiticons/trait_icon_18_zyraorigin.tex"
+  "rn_b": {
+   "name": "R&B",
+   "unique": false,
+   "icon": "tft-trait/da_rnb19.png"
   },
-  "flora_fatalis": {
-   "name": "フローラ・ファターリス",
-   "tiers": [
-    1,
-    2
-   ],
-   "description": "「フローラ・ファターリス」のチャンピオンは敵をキルすると、以下を獲得する:\n(1) 10マナ\n(2) さらに、最も体力が低い味方を最大体力の7%分回復させる。",
-   "icon": "assets/ux/traiticons/trait_icon_18_florafatalis.tex"
+  "seraphine_indie_trait": {
+   "name": "インディー",
+   "unique": false,
+   "icon": "tft-trait/da_seraphine19_indietrait.png"
   },
-  "summoner": {
-   "name": "サモナー",
-   "tiers": [
-    2,
-    3
-   ],
-   "description": "自身の召喚ユニットを強化する方法はそれぞれ異なる。\n\nヨリック: 体力+（数値）%\nアジール: ダメージ+（数値）%\nママ鳥: ダメージ+45%\nザイラ: 植物の通常攻撃+（数値）\n(2) 召喚ユニットを強化\n(3) 各効果が50%増加",
-   "icon": "assets/ux/traiticons/trait_icon_18_summoner.tex"
+  "seraphine_rising_star_trait": {
+   "name": "ライジングスター",
+   "unique": false,
+   "icon": "tft-trait/da_seraphine19_risingstartrait.png"
   },
-  "blossom": {
-   "name": "ブロッサム",
-   "tiers": [
-    3,
-    5,
-    7,
-    9,
-    11
-   ],
-   "description": "戦闘後、ウィスプが強化される。\n\n「ブロッサム」のチャンピオンは攻撃力、魔力、最大体力の10%を獲得する。\n(3) ウィスプがアップグレード、12%\n(5) ウィスプが全ショップで入手可能、30%\n(7) ウィスプ購入後に（数値）ゴールドを獲得、55%\n(9) 各ラウンドでウィスプを2体まで購入可能、65%\n(11) ウィスプに力が満ち溢れる、 100%",
-   "icon": "assets/ux/traiticons/trait_icon_18_blossom.tex"
+  "seraphine_superstar_trait": {
+   "name": "スーパースター",
+   "unique": false,
+   "icon": "tft-trait/da_seraphine19_superstartrait.png"
   },
-  "emerald": {
-   "name": "エメラルドの神髄",
-   "tiers": [
-    1
-   ],
-   "description": "味方を最も強いタリックの上にドラッグしてペアにすると、その味方はタリックのスキルから強力なボーナスを得る。",
-   "icon": "assets/ux/traiticons/trait_icon_18_emeraldaspect.tex"
+  "sona_unique_trait": {
+   "name": "プロデューサー",
+   "unique": true,
+   "icon": "tft-trait/da_sona19_uniquetrait.png"
+  },
+  "swiftstriker": {
+   "name": "早業",
+   "unique": false,
+   "icon": "tft-trait/da_swiftstriker19.png"
+  },
+  "teemo_unique_trait": {
+   "name": "ハイプマン",
+   "unique": true,
+   "icon": "tft-trait/da_teemo19_uniquetrait.png"
+  },
+  "trickshot": {
+   "name": "トリックショット",
+   "unique": false,
+   "icon": "tft-trait/da_trickshot19.png"
+  },
+  "true_damage": {
+   "name": "True Damage",
+   "unique": false,
+   "icon": "tft-trait/da_truedamage19.png"
+  },
+  "twisted_fate_unique_trait": {
+   "name": "タンゴ",
+   "unique": true,
+   "icon": "tft-trait/da_twistedfate19_uniquetrait.png"
+  },
+  "virtuosos": {
+   "name": "クラシック",
+   "unique": false,
+   "icon": "tft-trait/da_virtuosos19.png"
+  },
+  "zeri_unique_trait": {
+   "name": "ゴス",
+   "unique": true,
+   "icon": "tft-trait/da_zeri19_uniquetrait.png"
   }
  },
  "items": {
-  "bf_sword": {
-   "name": "B.F.ソード",
-   "kind": "component",
-   "recipe": [],
-   "stats": [
-    "攻撃力 +10%"
-   ],
-   "description": "",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_bfsword.tex"
-  },
-  "chain_vest": {
-   "name": "チェイン ベスト",
-   "kind": "component",
-   "recipe": [],
-   "stats": [
-    "物理防御 +20"
-   ],
-   "description": "",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_chainvest.tex"
-  },
-  "frying_pan": {
-   "name": "フライパン",
-   "kind": "component",
-   "recipe": [],
-   "stats": [],
-   "description": "",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_fryingpan.tex"
-  },
-  "giants_belt": {
-   "name": "ジャイアント ベルト",
-   "kind": "component",
-   "recipe": [],
-   "stats": [
-    "体力 +150"
-   ],
-   "description": "",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_giantsbelt.tex"
-  },
-  "needlessly_large_rod": {
-   "name": "ムダニ デカイ ロッド",
-   "kind": "component",
-   "recipe": [],
-   "stats": [
-    "魔力 +10"
-   ],
-   "description": "",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_needlesslylargerod.tex"
-  },
-  "negatron_cloak": {
-   "name": "ネガトロン クローク",
-   "kind": "component",
-   "recipe": [],
-   "stats": [
-    "魔法防御 +20"
-   ],
-   "description": "",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_negatroncloak.tex"
-  },
-  "recurve_bow": {
-   "name": "リカーブ ボウ",
-   "kind": "component",
-   "recipe": [],
-   "stats": [
-    "攻撃速度 +10%"
-   ],
-   "description": "",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_recurvebow.tex"
-  },
-  "sparring_gloves": {
-   "name": "スパーリング グローブ",
-   "kind": "component",
-   "recipe": [],
-   "stats": [
-    "クリティカル率 +20%"
-   ],
-   "description": "",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_sparringgloves.tex"
-  },
-  "spatula": {
-   "name": "へら",
-   "kind": "component",
-   "recipe": [],
-   "stats": [],
-   "description": "",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_spatula.tex"
-  },
-  "tear_of_the_goddess": {
-   "name": "女神の涙",
-   "kind": "component",
-   "recipe": [],
-   "stats": [],
-   "description": "",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_tearofthegoddess.tex"
-  },
-  "emblem_blackthorn": {
-   "name": "ブラックソーンの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "spatula",
-    "giants_belt"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「ブラックソーン」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_blackthorn.tex",
-   "trait": "blackthorn"
-  },
-  "emblem_blossom": {
-   "name": "ブロッサムの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "spatula",
-    "needlessly_large_rod"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「ブロッサム」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_blossom.tex",
-   "trait": "blossom"
-  },
-  "emblem_brawler": {
-   "name": "ブローラーの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "frying_pan",
-    "giants_belt"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「ブローラー」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_brawler.tex",
-   "trait": "brawler"
-  },
-  "emblem_elderwood": {
-   "name": "エルダーウッドの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "spatula",
-    "chain_vest"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「エルダーウッド」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_elderwood.tex",
-   "trait": "elderwood"
-  },
-  "emblem_executioner": {
-   "name": "エクセキューショナーの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "frying_pan",
-    "sparring_gloves"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「エクセキューショナー」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_executioner.tex",
-   "trait": "executioner"
-  },
-  "emblem_fae": {
-   "name": "フェイの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "spatula",
-    "bf_sword"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「フェイ」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_fae.tex",
-   "trait": "fae"
-  },
-  "emblem_hunter": {
-   "name": "ハンターの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "frying_pan",
-    "bf_sword"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「ハンター」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_hunter.tex",
-   "trait": "hunter"
-  },
-  "emblem_inferno": {
-   "name": "インフェルノの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "spatula",
-    "recurve_bow"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「インフェルノ」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_inferno.tex",
-   "trait": "inferno"
-  },
-  "emblem_invoker": {
-   "name": "インヴォーカーの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "frying_pan",
-    "tear_of_the_goddess"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「インヴォーカー」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_invoker.tex",
-   "trait": "invoker"
-  },
-  "emblem_lunar": {
-   "name": "ルナーの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "spatula",
-    "tear_of_the_goddess"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「ルナー」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_lunar.tex",
-   "trait": "lunar"
-  },
-  "emblem_primal": {
-   "name": "プライマルの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "spatula",
-    "sparring_gloves"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「プライマル」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_primal.tex",
-   "trait": "primal"
-  },
-  "emblem_rapidfire": {
-   "name": "ラピッドファイアの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "frying_pan",
-    "recurve_bow"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「ラピッドファイア」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_rapidfire.tex",
-   "trait": "rapidfire"
-  },
-  "emblem_slayer": {
-   "name": "ラヴィジャーの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "frying_pan",
-    "negatron_cloak"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「ラヴィジャー」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_ravager.tex",
-   "trait": "slayer"
-  },
-  "emblem_spellweaver": {
-   "name": "スペルウィーバーの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "frying_pan",
-    "needlessly_large_rod"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「スペルウィーバー」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_spellweaver.tex",
-   "trait": "spellweaver"
-  },
-  "emblem_sprykin": {
-   "name": "スプライキンの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "spatula",
-    "negatron_cloak"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「スプライキン」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_sprykin.tex",
-   "trait": "sprykin"
-  },
-  "emblem_vanguard": {
-   "name": "ヴァンガードの紋章",
-   "kind": "emblem",
-   "recipe": [
-    "frying_pan",
-    "chain_vest"
-   ],
-   "stats": [],
-   "description": "装備したチャンピオンが「ヴァンガード」の特性を獲得する。",
-   "icon": "assets/maps/particles/tft/item_icons/traits/spatula/set18/tft18_emblem_vanguard.tex",
-   "trait": "vanguard"
-  },
   "adaptive_helm": {
    "name": "アダプティブ ヘルム",
    "kind": "completed",
@@ -1628,7 +832,8 @@
     "魔法防御 +20"
    ],
    "description": "あらゆるソースから獲得するマナが追加で15%増加する。装備者は役割に応じて追加ボーナスを獲得する。\n\nタンク/ファイター: 物理防御と魔法防御が30増加する。\n\nその他の役割: 攻撃力と魔力が10%増加する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_adaptivehelm.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_adaptivehelm.png"
   },
   "archangels_staff": {
    "name": "アークエンジェル スタッフ",
@@ -1641,7 +846,8 @@
     "魔力 +30"
    ],
    "description": "戦闘開始時: 戦闘中、5秒ごとに魔力が20%増加する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_archangelsstaff.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_archangelsstaff.png"
   },
   "bloodthirster": {
    "name": "ブラッドサースター",
@@ -1650,13 +856,10 @@
     "bf_sword",
     "negatron_cloak"
    ],
-   "stats": [
-    "攻撃力 +15%",
-    "魔力 +15",
-    "魔法防御 +20"
-   ],
-   "description": "各戦闘で1回、体力が40%になった際、最大体力の25%にあたる耐久値を持つシールドを獲得する。このシールドは最大で5秒間持続する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_bloodthirster.tex"
+   "stats": [],
+   "description": "",
+   "changedInPatch": true,
+   "icon": "tft-item/da_bloodthirster.png"
   },
   "blue_buff": {
    "name": "ブルーバフ",
@@ -1665,12 +868,10 @@
     "tear_of_the_goddess",
     "tear_of_the_goddess"
    ],
-   "stats": [
-    "攻撃力 +15%",
-    "魔力 +15"
-   ],
-   "description": "あらゆるソースから、攻撃力と魔力が追加で10%増加する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_bluebuff.tex"
+   "stats": [],
+   "description": "",
+   "changedInPatch": true,
+   "icon": "tft-item/da_bluebuff.png"
   },
   "bramble_vest": {
    "name": "ブランブル ベスト",
@@ -1683,7 +884,112 @@
     "物理防御 +50"
    ],
    "description": "最大体力が6%増加する。\n\n通常攻撃で受けるダメージが5%軽減される。通常攻撃を受けると、隣接するすべての敵に100の魔法ダメージを与える。\n\nクールダウン: 2秒",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_bramblevest.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_bramblevest.png"
+  },
+  "bf_sword": {
+   "name": "B.F.ソード",
+   "kind": "component",
+   "recipe": [],
+   "stats": [
+    "攻撃力 +10%"
+   ],
+   "description": "攻撃力 +10%",
+   "changedInPatch": false,
+   "icon": "tft-item/da_component_bfsword.png"
+  },
+  "chain_vest": {
+   "name": "チェイン ベスト",
+   "kind": "component",
+   "recipe": [],
+   "stats": [
+    "物理防御 +20"
+   ],
+   "description": "物理防御  +20",
+   "changedInPatch": false,
+   "icon": "tft-item/da_component_chainvest.png"
+  },
+  "frying_pan": {
+   "name": "フライパン",
+   "kind": "component",
+   "recipe": [],
+   "stats": [],
+   "description": "…他に、これがここにある理由がある？",
+   "changedInPatch": false,
+   "icon": "tft-item/da_component_fryingpan.png"
+  },
+  "giants_belt": {
+   "name": "ジャイアント ベルト",
+   "kind": "component",
+   "recipe": [],
+   "stats": [
+    "体力 +150"
+   ],
+   "description": "体力  +150",
+   "changedInPatch": false,
+   "icon": "tft-item/da_component_giantsbelt.png"
+  },
+  "needlessly_large_rod": {
+   "name": "ムダニ デカイ ロッド",
+   "kind": "component",
+   "recipe": [],
+   "stats": [
+    "魔力 +10"
+   ],
+   "description": "魔力  +10",
+   "changedInPatch": false,
+   "icon": "tft-item/da_component_needlesslylargerod.png"
+  },
+  "negatron_cloak": {
+   "name": "ネガトロン クローク",
+   "kind": "component",
+   "recipe": [],
+   "stats": [
+    "魔法防御 +20"
+   ],
+   "description": "魔法防御  +20",
+   "changedInPatch": false,
+   "icon": "tft-item/da_component_negatroncloak.png"
+  },
+  "recurve_bow": {
+   "name": "リカーブ ボウ",
+   "kind": "component",
+   "recipe": [],
+   "stats": [
+    "攻撃速度 +10%"
+   ],
+   "description": "攻撃速度 +10%",
+   "changedInPatch": false,
+   "icon": "tft-item/da_component_recurvebow.png"
+  },
+  "sparring_gloves": {
+   "name": "スパーリング グローブ",
+   "kind": "component",
+   "recipe": [],
+   "stats": [
+    "クリティカル率 +20%"
+   ],
+   "description": "クリティカル率 +20",
+   "changedInPatch": false,
+   "icon": "tft-item/da_component_sparringgloves.png"
+  },
+  "spatula": {
+   "name": "へら",
+   "kind": "component",
+   "recipe": [],
+   "stats": [],
+   "description": "きっと何かが起こるはず。",
+   "changedInPatch": false,
+   "icon": "tft-item/da_component_spatula.png"
+  },
+  "tear_of_the_goddess": {
+   "name": "女神の涙",
+   "kind": "component",
+   "recipe": [],
+   "stats": [],
+   "description": "マナ自動回復  +1",
+   "changedInPatch": false,
+   "icon": "tft-item/da_component_tearofthegoddess.png"
   },
   "crownguard": {
    "name": "クラウンガード",
@@ -1692,13 +998,10 @@
     "needlessly_large_rod",
     "chain_vest"
    ],
-   "stats": [
-    "魔力 +20",
-    "物理防御 +20",
-    "体力 +100"
-   ],
-   "description": "戦闘開始時: 8秒間、自身の最大体力の25%にあたる耐久値を持つシールドを獲得する。\n\nシールドが消滅すると、魔力が25%増加する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_crownguard.tex"
+   "stats": [],
+   "description": "",
+   "changedInPatch": true,
+   "icon": "tft-item/da_crownguard.png"
   },
   "deathblade": {
    "name": "デスブレード",
@@ -1707,11 +1010,10 @@
     "bf_sword",
     "bf_sword"
    ],
-   "stats": [
-    "攻撃力 +55%"
-   ],
-   "description": "装備する者と、それに対峙する者に平穏と静寂をもたらす剣。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_deathblade.tex"
+   "stats": [],
+   "description": "",
+   "changedInPatch": true,
+   "icon": "tft-item/da_deathblade.png"
   },
   "dragons_claw": {
    "name": "ドラゴン クロウ",
@@ -1724,7 +1026,8 @@
     "魔法防御 +60"
    ],
    "description": "最大体力が6%増加する。\n\n2秒ごとに最大体力の2.5%を回復する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_dragonsclaw.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_dragonsclaw.png"
   },
   "edge_of_night": {
    "name": "ナイト エッジ",
@@ -1740,7 +1043,8 @@
     "物理防御 +20"
    ],
    "description": "体力が60%になると、少しの間、対象指定不可状態になり、ステータス弱体効果を除去し、減少体力の20%を回復する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_guardianangel.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_edgeofnight.png"
   },
   "evenshroud": {
    "name": "イーブンシュラウド",
@@ -1754,7 +1058,8 @@
     "体力 +250"
    ],
    "description": "2マス以内の敵に30%の分解を付与する。戦闘開始から15秒間、物理防御と魔法防御が15増加する。\n\n分解: 物理防御を低下させる",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_spectralgauntlet.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_evenshroud.png"
   },
   "gargoyle_stoneplate": {
    "name": "ガーゴイル ストーンプレート",
@@ -1769,7 +1074,8 @@
     "体力 +100"
    ],
    "description": "装備者を攻撃対象としている敵1体につき、10の物理防御と10の魔法防御を獲得する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_gargoylestoneplate.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_gargoylestoneplate.png"
   },
   "giant_slayer": {
    "name": "ジャイアント スレイヤー",
@@ -1784,7 +1090,8 @@
     "攻撃速度 +15%"
    ],
    "description": "タンクに対して追加で15%のダメージ増加効果を獲得する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_madredsbloodrazor.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_giantslayer.png"
   },
   "guinsoos_rageblade": {
    "name": "グインソー レイジブレード",
@@ -1798,7 +1105,8 @@
     "攻撃速度 +10%"
    ],
    "description": "毎秒、攻撃速度が7%増加するスタックを獲得する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_guinsoosrageblade.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_guinsoosrageblade.png"
   },
   "hand_of_justice": {
    "name": "ハンド オブ ジャスティス",
@@ -1811,7 +1119,8 @@
     "クリティカル率 +20%"
    ],
    "description": "2つの効果を獲得する:攻撃力が15%、魔力が15%増加する。オムニヴァンプが12%増加する。\n\n体力が50%以上の場合は、攻撃力と魔力の増加量が2倍になる。体力が50%未満の場合は、オムニヴァンプの増加量が2倍になる。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_unstableconcoction.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_handofjustice.png"
   },
   "hextech_gunblade": {
    "name": "ヘクステック ガンブレード",
@@ -1825,7 +1134,8 @@
     "魔力 +20"
    ],
    "description": "最も残り体力の割合が低い味方の体力を、与えたダメージの20%分回復する。\n\n味方の回復量:",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_hextechgunblade.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_hextechgunblade.png"
   },
   "infinity_edge": {
    "name": "インフィニティ エッジ",
@@ -1839,7 +1149,8 @@
     "クリティカル率 +35%"
    ],
    "description": "正確無比を獲得する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_infinityedge.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_infinityedge.png"
   },
   "ionic_spark": {
    "name": "アイオニック スパーク",
@@ -1848,13 +1159,10 @@
     "needlessly_large_rod",
     "negatron_cloak"
    ],
-   "stats": [
-    "魔力 +15",
-    "魔法防御 +35",
-    "体力 +250"
-   ],
-   "description": "2マス以内の敵に30%の細断を付与する。スキルを使用した敵に対し、対象が使用したマナの150%にあたる魔法ダメージを与える。\n\n細断: 魔法防御を低下させる",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_ionicspark.tex"
+   "stats": [],
+   "description": "",
+   "changedInPatch": true,
+   "icon": "tft-item/da_ionicspark.png"
   },
   "jeweled_gauntlet": {
    "name": "ジュエル ガントレット",
@@ -1868,7 +1176,8 @@
     "クリティカル率 +35%"
    ],
    "description": "正確無比を獲得する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_jeweledgauntlet.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_jeweledgauntlet.png"
   },
   "krakens_fury": {
    "name": "クラーケンの怒り",
@@ -1883,7 +1192,8 @@
     "魔法防御 +20"
    ],
    "description": "通常攻撃するたびに、攻撃力が3.5%増加するスタックを最大15回まで獲得する。通常攻撃を15回行うと、攻撃速度が15%増加する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_krakenslayer.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_krakensfury.png"
   },
   "last_whisper": {
    "name": "ラスト ウィスパー",
@@ -1898,7 +1208,8 @@
     "クリティカル率 +20%"
    ],
    "description": "通常攻撃とスキルのダメージが3秒間、対象に30%の分解を付与する。この効果はスタックしない。\n\n分解: 物理防御を低下させる",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_lastwhisper.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_lastwhisper.png"
   },
   "morellonomicon": {
    "name": "モレロノミコン",
@@ -1912,7 +1223,8 @@
     "体力 +150"
    ],
    "description": "通常攻撃またはスキルでダメージを与えると、敵に10秒間1%の燃焼と33%の負傷を付与する。\n\n燃焼: 毎秒、対象の最大体力の一定割合を確定ダメージとして与える\n負傷: 回復効果を低下させる",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_morellonomicon.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_morellonomicon.png"
   },
   "nashors_tooth": {
    "name": "ナッシャー トゥース",
@@ -1928,7 +1240,8 @@
     "クリティカル率 +20%"
    ],
    "description": "通常攻撃時に2マナを追加で獲得する。クリティカル判定の場合は4に増加する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_leviathan.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_nashorstooth.png"
   },
   "protectors_vow": {
    "name": "プロテクターの誓い",
@@ -1942,7 +1255,8 @@
     "魔法防御 +25"
    ],
    "description": "戦闘開始時: マナが20増加する。\n\n体力が40%になると、15マナと最大体力の20%にあたる耐久値を持つシールドを獲得する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_frozenheart.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_protectorsvow.png"
   },
   "quicksilver": {
    "name": "クイックシルバー",
@@ -1957,7 +1271,8 @@
     "クリティカル率 +20%"
    ],
    "description": "戦闘開始時: 18秒間、行動妨害効果を受けなくなる。\n\n毎秒、攻撃速度が3%増加するスタックを獲得する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_quicksilver.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_quicksilver.png"
   },
   "rabadons_deathcap": {
    "name": "ラバドン デスキャップ",
@@ -1966,11 +1281,10 @@
     "needlessly_large_rod",
     "needlessly_large_rod"
    ],
-   "stats": [
-    "魔力 +55"
-   ],
-   "description": "一見ただの帽子だが、世界の創生と破壊が可能なほどの力を秘めている。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_rabadonsdeathcap.tex"
+   "stats": [],
+   "description": "",
+   "changedInPatch": true,
+   "icon": "tft-item/da_rabadonsdeathcap.png"
   },
   "red_buff": {
    "name": "レッドバフ",
@@ -1983,7 +1297,8 @@
     "攻撃速度 +45%"
    ],
    "description": "通常攻撃とスキルが5秒間、対象に1%の燃焼と33%の負傷を付与する。\n\n燃焼: 毎秒、対象の最大体力の一定割合にあたる確定ダメージを与える\n負傷: 受ける体力回復効果を低下させる",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_rapidfirecannon.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_redbuff.png"
   },
   "spear_of_shojin": {
    "name": "ショウジンの矛",
@@ -1992,12 +1307,10 @@
     "tear_of_the_goddess",
     "bf_sword"
    ],
-   "stats": [
-    "攻撃力 +15%",
-    "魔力 +15"
-   ],
-   "description": "通常攻撃時にマナを追加で5獲得する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_spearofshojin.tex"
+   "stats": [],
+   "description": "",
+   "changedInPatch": true,
+   "icon": "tft-item/da_spearofshojin.png"
   },
   "spirit_visage": {
    "name": "スピリット ビサージュ",
@@ -2010,7 +1323,8 @@
     "体力 +300"
    ],
    "description": "毎秒、減少体力の2%を自動回復する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_spiritvisagerr.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_spiritvisage.png"
   },
   "steadfast_heart": {
    "name": "揺るがぬ心",
@@ -2025,7 +1339,8 @@
     "クリティカル率 +20%"
    ],
    "description": "耐久力が5%増加する。体力が50%を上回っている間は、代わりに15%の耐久力を獲得する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_nightharvester.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_steadfastheart.png"
   },
   "steraks_gage": {
    "name": "ステラックの篭手",
@@ -2039,7 +1354,8 @@
     "体力 +300"
    ],
    "description": "体力が60%になると、装備者の最大体力の40%にあたる耐久値のシールドを獲得する。このシールドは4秒かけて急速に減少する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_steraksgage.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_steraksgage.png"
   },
   "strikers_flail": {
    "name": "ストライカー フレイル",
@@ -2054,7 +1370,8 @@
     "クリティカル率 +20%"
    ],
    "description": "クリティカル時に5秒間、5%のダメージ増加効果を獲得する。この効果は最大4回スタックする。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_powergauntlet.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_strikersflail.png"
   },
   "sunfire_cape": {
    "name": "サンファイア ケープ",
@@ -2068,7 +1385,8 @@
     "体力 +150"
    ],
    "description": "最大体力が8%増加する。\n\n2秒ごとに、2マス以内にいる敵1体に10秒間、1%の燃焼と33%の負傷を付与する。\n\n燃焼: 毎秒、対象の最大体力の一定割合を確定ダメージとして与える\n負傷: 回復効果を低下させる",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_redbuff.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_sunfirecape.png"
   },
   "tacticians_cape": {
    "name": "タクティシャンのケープ",
@@ -2079,7 +1397,8 @@
    ],
    "stats": [],
    "description": "味方チームの最大チームサイズが+1増加する。\n\n10秒間の戦闘後、10%の確率で1ゴールドがドロップする。\n\n「…そこに運を少々」",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_tacticiansring.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_tacticianscape.png"
   },
   "tacticians_crown": {
    "name": "タクティシャンの王冠",
@@ -2090,7 +1409,8 @@
    ],
    "stats": [],
    "description": "味方チームの最大チームサイズが+1増加する。\n\n戦闘に勝利すると、10%の確率で1ゴールドがドロップする。\n\n「…英雄の心…」",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_forceofnature.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_tacticianscrown.png"
   },
   "tacticians_shield": {
    "name": "タクティシャンの盾",
@@ -2101,7 +1421,8 @@
    ],
    "stats": [],
    "description": "味方チームの最大チームサイズが+1増加する。\n\n装備者が倒されると、10%の確率で1ゴールドがドロップする。\n\n「賢者の知恵に浸して…」",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_tacticiansscepter.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_tacticiansshield.png"
   },
   "thiefs_gloves": {
    "name": "盗賊のグローブ",
@@ -2115,7 +1436,8 @@
     "クリティカル率 +20%"
    ],
    "description": "毎ラウンド: ランダムなアイテムを2つ装備する。\n\n[アイテムスロットを3つ使用。]",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_thiefsgloves.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_thiefsgloves.png"
   },
   "titans_resolve": {
    "name": "巨人の誓い",
@@ -2124,12 +1446,10 @@
     "recurve_bow",
     "chain_vest"
    ],
-   "stats": [
-    "攻撃速度 +10%",
-    "物理防御 +20"
-   ],
-   "description": "通常攻撃した際、もしくはダメージを受けた際に、攻撃力が2%、魔力が2%増加する。この効果は25回までスタックする。\n\n最大スタックになると、10%のダメージ増加効果を獲得し、行動妨害を受けなくなる。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_titansresolve.tex"
+   "stats": [],
+   "description": "",
+   "changedInPatch": true,
+   "icon": "tft-item/da_titansresolve.png"
   },
   "void_staff": {
    "name": "ヴォイド スタッフ",
@@ -2143,7 +1463,8 @@
     "攻撃速度 +15%"
    ],
    "description": "通常攻撃とスキルのダメージが5秒間、対象に30%の細断を付与する。この効果はスタックしない。\n\n細断: 魔法防御を低下させる",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_voidstaff.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_voidstaff.png"
   },
   "warmogs_armor": {
    "name": "ワーモグ アーマー",
@@ -2156,7 +1477,8 @@
     "体力 +500"
    ],
    "description": "最大体力が18%増加する。",
-   "icon": "assets/maps/tft/icons/items/hexcore/tft_item_warmogsarmor.tex"
+   "changedInPatch": false,
+   "icon": "tft-item/da_warmogsarmor.png"
   }
  }
 }

@@ -2,13 +2,14 @@ import { useEffect, useState } from 'react';
 import { game, termIcon, termName } from '../data/game';
 import type { TermKind } from '../types';
 import type { TermRef } from './TermContext';
+import itemNotes from '../data/item-notes.json';
+
+const notes = itemNotes as Record<string, { usage: string }>;
 
 interface Props {
   term: TermRef;
   onClose: () => void;
 }
-
-const COST_LABEL = ['', '1コスト', '2コスト', '3コスト', '4コスト', '5コスト'];
 
 /** 用語の説明カード。カードの中の用語を押すと、同じカードの中で説明を切り替える */
 export function TermCard({ term, onClose }: Props) {
@@ -37,19 +38,21 @@ export function TermCard({ term, onClose }: Props) {
 
 function Chip({ kind, slug, go }: { kind: TermKind; slug: string; go: (t: TermRef) => void }) {
   const icon = termIcon(kind, slug);
+  const cost = kind === 'champion' ? game.champions[slug]?.cost : undefined;
   return (
     <button type="button" className={`term term--${kind} term--chip`} onClick={() => go({ kind, slug })}>
-      {icon && <img className={`term__icon term__icon--${kind}`} src={icon} alt="" />}
+      {icon && <img className={`term__icon term__icon--${kind} ${cost ? `cost-${cost}` : ''}`} src={icon} alt="" />}
       <span className="term__name">{termName(kind, slug)}</span>
     </button>
   );
 }
 
-function Title({ kind, slug, sub }: { kind: TermKind; slug: string; sub: string }) {
+function Title({ kind, slug, sub }: { kind: TermKind; slug: string; sub: React.ReactNode }) {
   const icon = termIcon(kind, slug);
+  const cost = kind === 'champion' ? game.champions[slug]?.cost : undefined;
   return (
     <div className="term-card__title">
-      {icon && <img className={`term-card__icon term__icon--${kind}`} src={icon} alt="" />}
+      {icon && <img className={`term-card__icon term__icon--${kind} ${cost ? `cost-${cost}` : ''}`} src={icon} alt="" />}
       <div>
         <div className="term-card__name">{termName(kind, slug)}</div>
         <div className="term-card__sub">{sub}</div>
@@ -80,28 +83,34 @@ function CardBody({ term, go }: { term: TermRef; go: (t: TermRef) => void }) {
   if (term.kind === 'champion') {
     const champion = game.champions[term.slug];
     if (!champion) return <p>説明が見つかりません。</p>;
+    const sameCost = Object.entries(game.champions).filter(
+      ([slug, c]) => slug !== term.slug && c.cost === champion.cost,
+    );
     return (
       <>
-        <Title kind="champion" slug={term.slug} sub={`チャンピオン・${COST_LABEL[champion.cost]}`} />
-        <dl className="term-card__list">
-          <dt>特性</dt>
-          <dd>
-            {champion.traits.map((t) => (
-              <Chip key={t} kind="trait" slug={t} go={go} />
-            ))}
-          </dd>
-          {champion.range !== null && (
-            <>
-              <dt>射程</dt>
-              <dd>{champion.range}マス</dd>
-            </>
-          )}
-        </dl>
-        {champion.ability.name && (
+        <Title
+          kind="champion"
+          slug={term.slug}
+          sub={<span className={`cost-badge cost-${champion.cost}`}>{champion.cost}コスト</span>}
+        />
+        {champion.traits.length > 0 && (
           <>
-            <h4 className="term-card__heading">スキル：{champion.ability.name}</h4>
-            <Description text={champion.ability.description} />
+            <h4 className="term-card__heading">特性</h4>
+            <div className="term-card__chips">
+              {champion.traits.map((t) => (
+                <Chip key={t} kind="trait" slug={t} go={go} />
+              ))}
+            </div>
           </>
+        )}
+        <h4 className="term-card__heading">同じ{champion.cost}コストのチャンピオン</h4>
+        <div className="term-card__chips">
+          {sameCost.map(([slug]) => (
+            <Chip key={slug} kind="champion" slug={slug} go={go} />
+          ))}
+        </div>
+        {champion.traits.length === 0 && (
+          <p className="term-card__note">特性とスキルの説明は、セット{game.set}のデータが公開されたら追加します。</p>
         )}
       </>
     );
@@ -114,7 +123,9 @@ function CardBody({ term, go }: { term: TermRef; go: (t: TermRef) => void }) {
       item.kind === 'component'
         ? Object.entries(game.items).filter(([, other]) => other.recipe.includes(term.slug))
         : [];
-    const kindLabel = item.kind === 'component' ? '素材アイテム' : item.kind === 'emblem' ? '紋章（特性を得るアイテム）' : '完成アイテム';
+    const kindLabel =
+      item.kind === 'component' ? '素材アイテム' : item.kind === 'emblem' ? '紋章（特性を得るアイテム）' : '完成アイテム';
+    const usage = notes[term.slug]?.usage;
     return (
       <>
         <Title kind="item" slug={term.slug} sub={kindLabel} />
@@ -126,6 +137,12 @@ function CardBody({ term, go }: { term: TermRef; go: (t: TermRef) => void }) {
               <span className="term-card__plus">＋</span>
               <Chip kind="item" slug={item.recipe[1]} go={go} />
             </div>
+          </>
+        )}
+        {usage && (
+          <>
+            <h4 className="term-card__heading">誰に持たせるか</h4>
+            <p className="term-card__text">{usage}</p>
           </>
         )}
         {item.stats.length > 0 && (
@@ -144,10 +161,15 @@ function CardBody({ term, go }: { term: TermRef; go: (t: TermRef) => void }) {
             <Description text={item.description} />
           </>
         )}
-        {item.trait && (
-          <div className="term-card__recipe">
-            <Chip kind="trait" slug={item.trait} go={go} />
-          </div>
+        {item.changedInPatch && (
+          <p className="term-card__note">
+            パッチ19.1で効果が大きく変わったアイテムです。数値と効果は、ゲーム内の説明で確認してください。
+          </p>
+        )}
+        {!item.changedInPatch && item.kind !== 'component' && item.stats.length > 0 && (
+          <p className="term-card__note">
+            能力値と効果は、全セット共通のアイテムデータから表示しています。今のパッチでは数値が違うことがあります。
+          </p>
         )}
         {usedIn.length > 0 && (
           <>
@@ -177,9 +199,6 @@ function CardBody({ term, go }: { term: TermRef; go: (t: TermRef) => void }) {
             </table>
           </>
         )}
-        {item.kind !== 'component' && item.stats.length > 0 && (
-          <p className="term-card__note">能力値と効果は、全セット共通のアイテムデータから表示しています。今のセットでは数値が違うことがあります。</p>
-        )}
       </>
     );
   }
@@ -191,20 +210,20 @@ function CardBody({ term, go }: { term: TermRef; go: (t: TermRef) => void }) {
     .sort(([, a], [, b]) => a.cost - b.cost);
   return (
     <>
-      <Title kind="trait" slug={term.slug} sub={trait.tiers.length > 0 ? `特性・発動する人数 ${trait.tiers.filter((t) => t < 100).join(' / ')}` : '特性'} />
-      <Description text={trait.description} />
-      {members.length > 0 && (
+      <Title kind="trait" slug={term.slug} sub={trait.unique ? '特性（1体だけが持つ特性）' : '特性'} />
+      {members.length > 0 ? (
         <>
           <h4 className="term-card__heading">この特性を持つチャンピオン</h4>
-          <div className="term-card__members">
-            {members.map(([slug, c]) => (
-              <span key={slug} className="term-card__member">
-                <Chip kind="champion" slug={slug} go={go} />
-                <span className="term-card__cost">{c.cost}コスト</span>
-              </span>
+          <div className="term-card__chips">
+            {members.map(([slug]) => (
+              <Chip key={slug} kind="champion" slug={slug} go={go} />
             ))}
           </div>
         </>
+      ) : (
+        <p className="term-card__note">
+          特性の効果と、この特性を持つチャンピオンは、セット{game.set}のデータが公開されたら追加します。
+        </p>
       )}
     </>
   );

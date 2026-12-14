@@ -37,7 +37,9 @@ function recipeQuestions(data: GameData, random: () => number): Question[] {
     const similar = craftable
       .filter(([other, otherItem]) => other !== slug && otherItem.recipe.some((c) => c === first || c === second))
       .map(([other]) => other);
-    const wrongs = pickDistinct(similar, 3, random);
+    // 紛らわしいアイテムが3つに足りないときは、ほかの完成アイテムで補う
+    const others = craftable.map(([other]) => other).filter((other) => other !== slug && !similar.includes(other));
+    const wrongs = [...pickDistinct(similar, 3, random), ...pickDistinct(others, 3, random)].slice(0, 3);
     const { choices, ids } = toChoices([slug, ...wrongs].map((s) => `{{item:${s}}}`), random);
     const answer = CHOICE_IDS[ids.indexOf(`{{item:${slug}}}`)];
 
@@ -49,11 +51,7 @@ function recipeQuestions(data: GameData, random: () => number): Question[] {
       wrongChoices[CHOICE_IDS[index]] = `{{item:${otherSlug}}}は、{{item:${a}}}と{{item:${b}}}で作ります。`;
     });
 
-    const usage =
-      notes[slug]?.usage ??
-      (item.kind === 'emblem' && item.trait
-        ? `持たせたチャンピオンが{{trait:${item.trait}}}の特性を得ます。あと1体で特性の効果が強くなるときに役立ちます。`
-        : undefined);
+    const usage = notes[slug]?.usage;
 
     return {
       id: `recipe-${slug}`,
@@ -80,6 +78,8 @@ function recipeQuestions(data: GameData, random: () => number): Question[] {
 
 /** 「チャンピオンXのコストはいくつですか？」 */
 function costQuestions(data: GameData): Question[] {
+  const costs = [...new Set(Object.values(data.champions).map((c) => c.cost))].sort((a, b) => a - b);
+  const ids = 'abcdefgh'.split('');
   return Object.entries(data.champions).map(([slug, champion]) => {
     const sameCost = Object.entries(data.champions)
       .filter(([other, c]) => other !== slug && c.cost === champion.cost)
@@ -91,16 +91,13 @@ function costQuestions(data: GameData): Question[] {
       category: 'champion_cost',
       type: 'knowledge',
       question: `{{champion:${slug}}}のコストはいくつですか？`,
-      choices: [1, 2, 3, 4, 5].slice(0, 5).map((cost, index) => ({
-        id: ['a', 'b', 'c', 'd', 'e'][index],
-        text: `${cost}コスト`,
-      })),
-      answer: ['a', 'b', 'c', 'd', 'e'][champion.cost - 1],
+      choices: costs.map((cost, index) => ({ id: ids[index], text: `${cost}コスト` })),
+      answer: ids[costs.indexOf(champion.cost)],
       explanation: {
         conclusion: `{{champion:${slug}}}は${champion.cost}コストのチャンピオンです。`,
         usage:
           sameCost.length > 0
-            ? `同じ${champion.cost}コストのチャンピオンには、${sameCost.join('、')}などがいます。コストが高いチャンピオンほど、レベルを上げないとショップに出にくくなります。`
+            ? `同じ${champion.cost}コストのチャンピオンには、${sameCost.join('、')}などがいます。`
             : undefined,
       },
     } satisfies Question;
